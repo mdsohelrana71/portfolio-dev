@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MD SOHEL RANA | Web Developer</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#00f0ff',      // cyan
+            'accent-2': '#ff00aa',    // magenta
+            'accent-3': '#00ff9d',    // neon green
+            'dark': '#0a0a0f',
+            'darker': '#050509',
+            'card': '#111118',
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts - optional but looks modern -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    .gradient-text {
+      background: linear-gradient(90deg, #00f0ff, #ff00aa, #00ff9d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
+</head>
+<body class="bg-darker text-gray-200 min-h-screen">
+
+  <!-- Floating gradient orbs (decorative) -->
+  <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+    <div class="absolute -left-20 top-20 w-96 h-96 bg-accent/10 rounded-full blur-3xl"></div>
+    <div class="absolute right-10 bottom-20 w-80 h-80 bg-accent-2/10 rounded-full blur-3xl"></div>
+    <div class="absolute left-1/3 top-1/2 w-64 h-64 bg-accent-3/10 rounded-full blur-3xl"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-gray-800/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold gradient-text">Md Sohel Rana</a>
+      
+      <div class="hidden md:flex gap-10 text-sm font-medium">
+        <a href="#about" class="hover:text-accent transition-colors">About</a>
+        <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      </div>
+      
+      <div class="md:hidden">
+        <button class="text-accent text-2xl">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-16 items-center">
+      
+      <div>
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+          I'm <span class="gradient-text">MD SOHEL RANA</span><br>
+          Web Developer
+        </h1>
+        
+        <p class="text-xl text-gray-400 mb-10 max-w-xl">
+          I aim to contribute effectively in a professional environment by leveraging my technical expertise and management skills to achieve targets and deliver high performance.
+        </p>
+        
+        <div class="flex flex-wrap gap-5">
+          <a href="#projects" 
+             class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-8 py-4 rounded-lg hover:brightness-110 transition">
+            View My Work
+          </a>
+          <a href="#contact" 
+             class="border-2 border-accent text-accent font-semibold px-8 py-4 rounded-lg hover:bg-accent/10 transition">
+            Let's Talk →
+          </a>
+        </div>
+      </div>
+      
+      <div class="relative hidden md:block">
+        <div class="absolute inset-0 bg-gradient-to-tr from-accent/20 to-accent-2/20 rounded-3xl blur-2xl"></div>
+        <!-- Replace with your photo: Save the uploaded image as 'profile.jpg' and link it here -->
+        <div class="relative bg-card border border-gray-800 rounded-3xl p-3 shadow-2xl">
+          <img src="https://i.postimg.cc/pX8kXMPK/me.png" alt="MD SOHEL RANA" class="aspect-square object-cover rounded-2xl">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-32 border-t border-gray-800/50">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-16 text-center">
+        <span class="gradient-text">About Me</span>
+      </h2>
+      
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="space-y-6 text-lg text-gray-300 leading-relaxed">
+          <p>
+            I aim to contribute effectively in a professional environment by leveraging my technical expertise and management skills to achieve targets and deliver high performance. I am eager to apply my creativity, innovative ideas, and problem-solving abilities to successfully accomplish projects and drive organizational growth.
+          </p>
+          <p>
+            With experience in web development using PHP, Laravel, React, and more, I focus on building robust, scalable applications.
+          </p>
+          <p>
+            Currently open to new opportunities — remote / freelance / full-time.
+          </p>
+        </div>
+        
+        <div class="bg-card border border-gray-800 rounded-2xl p-8">
+          <h3 class="text-2xl font-semibold mb-6 gradient-text">Quick Facts</h3>
+          <ul class="space-y-4 text-gray-300">
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> Based in Mirpur DOHS, Dhaka, Bangladesh</li>
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> 3+ years of web development (2022-2025)</li>
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> Full-Stack Web Developer</li>
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> PHP • Laravel • React • Tailwind • Bootstrap </li>
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> Languages: Bangla, English</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Education Section -->
+      <div class="mt-20">
+        <h3 class="text-3xl font-bold mb-8 gradient-text">Education</h3>
+        <ul class="space-y-6 text-gray-300">
+          <li>
+            <h4 class="font-semibold">Bachelor of Social Science (BSS)</h4>
+            <p>Gouripur munshi fazlur rahman govt college, 2015</p>
+          </li>
+          <li>
+            <h4 class="font-semibold">Higher Secondary School Certificate (HSC)</h4>
+            <p>Chandina Redwan Ahmed University College, 2012 - 2014</p>
+          </li>
+          <li>
+            <h4 class="font-semibold">Secondary School Certificate (SSC)</h4>
+            <p>Elliotgonj R.B.high School, 2007 - 2012</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-32 bg-dark/50 border-t border-gray-800/50">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-20 text-center">
+        <span class="gradient-text">My Skill Set</span>
+      </h2>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">⚡</div>
+          <h4 class="font-semibold text-xl mb-2">PHP</h4>
+          <p class="text-sm text-gray-400">Core Language</p>
+        </div>
+        
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">🌐</div>
+          <h4 class="font-semibold text-xl mb-2">Laravel</h4>
+          <p class="text-sm text-gray-400">Framework</p>
+        </div>
+        
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">🎨</div>
+          <h4 class="font-semibold text-xl mb-2">JavaScript / jQuery / AJAX</h4>
+          <p class="text-sm text-gray-400">Frontend</p>
+        </div>
+        
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">🚀</div>
+          <h4 class="font-semibold text-xl mb-2">React</h4>
+          <p class="text-sm text-gray-400">Library</p>
+        </div>
+        
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">🖌️</div>
+          <h4 class="font-semibold text-xl mb-2">CSS / Bootstrap / Tailwind</h4>
+          <p class="text-sm text-gray-400">Styling</p>
+        </div>
+
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">💾</div>
+          <h4 class="font-semibold text-xl mb-2">MySQL / PostgreSQL</h4>
+          <p class="text-sm text-gray-400">Databases</p>
+        </div>
+
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">🛠️</div>
+          <h4 class="font-semibold text-xl mb-2">GitHub / Gitlab</h4>
+          <p class="text-sm text-gray-400">Version Control</p>
+        </div>
+
+        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1">
+          <div class="text-4xl mb-4">📋</div>
+          <h4 class="font-semibold text-xl mb-2">ClickUp / Usersnap / Trello</h4>
+          <p class="text-sm text-gray-400">Project Management</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-32 border-t border-gray-800/50">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-20 text-center">
+        <span class="gradient-text">Featured Projects</span>
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Project Card 1 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            TextCRM
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">TextCRM</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, React, Tailwind, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">TextCRM is a smart, cloud-based CRM platform that helps businesses manage customer communication and grow efficiently.</p>
+            <a href="https://textcrm.chat" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            Droptienda
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">Droptienda</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, JavaScript, jQuery, AJAX, Bootstrap, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">Droptienda is an all-in-one eCommerce platform that helps businesses easily create, manage, and grow their online stores.</p>
+            <a href="https://www.droptienda.com" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            Archimple
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">Archimple</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, MySQL, HTML, Bootstrap</p>
+            <p class="text-gray-300 mb-4 text-sm">Archimple is an online architectural design platform that offers customized house plans and professional design services to simplify your home-building journey.</p>
+            <a href="https://www.archimple.com" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            DHL Program
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">DHL Program</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, Bootstrap, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">DHL-Program is a referral program system that allows users to earn rewards by referring others to DHL's services.</p>
+            <p class="text-gray-400 text-sm">Access to the admin panel only</p>
+          </div>
+        </div>
+
+        <!-- Project Card 5 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            KobiBD
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">KobiBD</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, Bootstrap, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">KobiBD is an online platform that promotes Bangladeshi literature by connecting readers with books, authors, and creative literary works.</p>
+            <a href="https://kobibd.com" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 6 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            Amaderhat
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">Amaderhat</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, Bootstrap, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">Amaderhat is an online marketplace that specializes in selling high-quality sanitary products at competitive prices.</p>
+            <a href="https://amaderhat.com" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Project Card 7 -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2">
+          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-6xl group-hover:scale-110 transition-transform">
+            Buyerseller
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold mb-3">Buyerseller</h3>
+            <p class="text-gray-400 mb-4">PHP, Laravel, Bootstrap, MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">Buyerseller is a global B2B marketplace where sellers can create accounts, list their products, and sell directly to other businesses worldwide.</p>
+            <a href="https://www.buyerseller.ca" class="text-accent hover:underline">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <section id="contact" class="py-32 border-t border-gray-800/50 bg-gradient-to-b from-dark to-darker">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-6xl font-bold mb-10 gradient-text">
+        Let's Build Something Great
+      </h2>
+      
+      <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
+        I'm currently available for freelance work and full-time opportunities.
+        Feel free to reach out if you want to collaborate!
+      </p>
+      
+      <a href="mailto:mdsohelrana77773@gmail.com"
+         class="inline-block bg-gradient-to-r from-accent to-accent-2 text-black font-bold text-lg px-12 py-6 rounded-full hover:brightness-110 transition transform hover:scale-105">
+        Get in Touch →
+      </a>
+
+      <div class="mt-12 flex justify-center gap-8 text-gray-400">
+        <a href="tel:01822-982809" class="hover:text-accent">01822-982809</a>
+        <a href="https://github.com/mdsohelrana71" class="hover:text-accent">GitHub</a>
+      </div>
+      
+      <div class="mt-20 text-gray-500 text-sm">
+        © 2026 MD SOHEL RANA • Built with Tailwind CSS
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
