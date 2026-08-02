@@ -30,12 +30,14 @@
   
   <style>
     body { font-family: 'Inter', system-ui, sans-serif; }
+    
     .gradient-text {
       background: linear-gradient(90deg, #00f0ff, #ff00aa, #00ff9d);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
+
     #back-to-top {
       opacity: 0;
       visibility: hidden;
@@ -45,11 +47,109 @@
       opacity: 1;
       visibility: visible;
     }
+
     .company-name {
       background: linear-gradient(90deg, #ff7e5f, #feb47b);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
+    }
+
+    /* ────────────────────────────────────────
+       Dark ↔ Light Mode
+    ──────────────────────────────────────── */
+    html {
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    /* Light mode variables */
+    html.light {
+      --bg-darker: #f8f9fc;
+      --bg-dark:   #ffffff;
+      --card:      #f1f5f9;
+      --text-main: #0f172a;
+      --text-light:#334155;
+      --text-muted:#64748b;
+      --border:    #cbd5e1;
+    }
+
+    html.light body {
+      background-color: var(--bg-darker);
+      color: var(--text-main);
+    }
+
+    html.light .bg-darker       { background-color: var(--bg-darker); }
+    html.light .bg-dark         { background-color: var(--bg-dark);   }
+    html.light .bg-card         { background-color: var(--card);     }
+    html.light .text-gray-200   { color: var(--text-main)    !important; }
+    html.light .text-gray-300   { color: var(--text-light)   !important; }
+    html.light .border-gray-800\/50 { border-color: var(--border) !important; }
+
+    /* Slightly adjusted gradient in light mode */
+    html.light .gradient-text {
+      background: linear-gradient(90deg, #0066ff, #d7008f, #00b380);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Softer orbs in light mode */
+    html.light .bg-accent\/10,
+    html.light .bg-accent-2\/10,
+    html.light .bg-accent-3\/10 {
+      opacity: 0.07;
+    }
+
+    /* Theme button hover effect */
+    #theme-toggle:hover .theme-icon,
+    #theme-toggle-mobile:hover .theme-icon {
+      transform: scale(1.2) rotate(15deg);
+    }
+
+    /* ────────────────────────────────────────
+       IMPORTANT: Navbar fixes for LIGHT MODE
+    ──────────────────────────────────────── */
+    html.light nav {
+      background-color: rgba(255, 255, 255, 0.92) !important;
+      backdrop-filter: blur(12px) !important;
+      border-bottom-color: rgba(203, 213, 225, 0.8) !important;
+    }
+
+    html.light nav a,
+    html.light nav button,
+    html.light nav .text-gray-300,
+    html.light nav .text-gray-200 {
+      color: var(--text-main) !important;
+    }
+
+    html.light nav a:hover,
+    html.light nav button:hover {
+      color: #0066ff !important;
+    }
+
+    /* Resume button in light mode */
+    html.light a.bg-gradient-to-r.from-accent.to-accent-2 {
+      background: linear-gradient(to right, #3b82f6, #a855f7) !important;
+      color: white !important;
+    }
+
+    html.light a.bg-gradient-to-r.from-accent.to-accent-2:hover {
+      filter: brightness(1.1);
+    }
+
+    /* Mobile menu in light mode */
+    html.light #mobile-menu {
+      background-color: var(--bg-dark) !important;
+      border-top-color: var(--border) !important;
+    }
+
+    /* Logo border in light mode */
+    html.light nav img {
+      border-color: #0066ff !important;
+    }
+
+    html.light nav img:hover {
+      border-color: #d7008f !important;
+      box-shadow: 0 0 20px rgba(215, 0, 143, 0.3) !important;
     }
   </style>
 </head>
@@ -73,11 +173,17 @@
         >
       </a>
       
-      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
         <a href="#about" class="hover:text-accent transition-colors">About</a>
         <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
         <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
         <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+
+        <!-- Theme Toggle (Desktop) -->
+        <button id="theme-toggle" class="text-gray-300 hover:text-accent transition text-xl px-1" title="Toggle dark/light mode">
+          <span class="theme-icon">🌙</span>
+        </button>
+
         <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" 
            target="_blank" rel="noopener noreferrer"
            class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-5 py-2 rounded-lg hover:brightness-110 transition text-sm">
@@ -85,7 +191,11 @@
         </a>
       </div>
       
-      <div class="md:hidden">
+      <div class="md:hidden flex items-center gap-4">
+        <!-- Theme Toggle (Mobile) -->
+        <button id="theme-toggle-mobile" class="text-accent text-2xl" title="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
         <button id="mobile-toggle" class="text-accent text-2xl">☰</button>
       </div>
     </div>
@@ -96,6 +206,12 @@
         <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
         <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
         <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+
+        <!-- Theme Toggle inside mobile menu -->
+        <button id="theme-toggle-mobile-menu" class="hover:text-accent transition-colors flex items-center gap-3">
+          <span class="theme-icon">🌙</span> Toggle Theme
+        </button>
+
         <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" 
            target="_blank" rel="noopener noreferrer"
            class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-6 py-3 rounded-lg hover:brightness-110 transition text-center">
@@ -212,71 +328,81 @@
     </div>
   </section>
 
-  <!-- Featured Projects - All 7 items included and centered -->
+  <!-- Featured Projects -->
   <section id="projects" class="py-32 border-t border-gray-800/50">
     <div class="max-w-7xl mx-auto px-6">
       <h2 class="text-5xl font-bold mb-16 text-center gradient-text">Featured Projects</h2>
       
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
-        <!-- 1. TextCRM -->
+        <!-- TextCRM -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <img src="https://i.postimg.cc/sxMxcMFG/Text-CRM-Whats-App-First-CRM-for-Seamless-Customer-Engagement.png" alt="TextCRM" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">TextCRM</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • React • Tailwind • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">Smart cloud-based CRM platform for managing customer communication and business growth.</p>
-            <a href="https://textcrm.chat" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://textcrm.chat" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
 
-        <!-- 2. Droptienda -->
+        <!-- Droptienda -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <img src="https://cdn.prod.website-files.com/6779b569f567a08f9b4000a0/67af4ba646090d42f9613c61_70fd30afc311975c4db55e38e79f4e3d_droptienda-online-shop-fulfillment.webp" alt="Droptienda" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Droptienda</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • JavaScript • jQuery • AJAX • Bootstrap • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">All-in-one eCommerce platform to easily create, manage and grow online stores.</p>
-            <a href="https://www.droptienda.com" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://www.droptienda.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
 
-        <!-- DHL Program - No link, special text instead -->
+        <!-- DHL Program -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <img src="https://i.postimg.cc/q7Yv7khm/DHL.png" alt="DHL Program" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">DHL Program</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">Referral program system that allows users to earn rewards by referring others to DHL's services.</p>
-            <!-- Changed: No link + clear message -->
             <p class="text-gray-500 italic text-sm mt-2 font-medium">
               Access to the admin panel only (no public link available)
             </p>
           </div>
         </div>
 
-        <!-- 5. KobiBD -->
+        <!-- KobiBD -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <img src="https://i.postimg.cc/XqGKqJz5/kaba-ba-da-data-kama-kaba-ba-da-data-kama.png" alt="KobiBD" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">KobiBD</h3>
-            <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
+            <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Tailwind • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">Online platform promoting Bangladeshi literature — connecting readers, books and authors.</p>
-            <a href="https://kobibd.com" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://kobibd.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
 
-        <!-- 6. Amaderhat -->
+        <!-- Nick -->
+        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/t4wWV23V/NICK-E-commerce-Header-08-02-2026-02-18-PM.png" alt="Nick" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="p-5">
+            <h3 class="text-2xl font-bold mb-2">Nick</h3>
+            <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
+            <p class="text-gray-300 mb-4 text-sm">Discover premium fashion for men, women, and kids with quality products and nationwide delivery across Bangladesh.</p>
+            <a href="https://nick.com.bd" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+          </div>
+        </div>
+
+        <!-- Amaderhat -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <img src="https://i.postimg.cc/65PSM4K9/amaderhat.png" alt="Amaderhat" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Amaderhat</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">Online marketplace for high-quality sanitary products at competitive prices.</p>
-            <a href="https://amaderhat.com" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://amaderhat.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
 
-        <!-- 3. Archimple -->
+        <!-- Archimple -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
             Archimple
@@ -285,11 +411,11 @@
             <h3 class="text-2xl font-bold mb-2">Archimple</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • MySQL • HTML • Bootstrap</p>
             <p class="text-gray-300 mb-4 text-sm">Online architectural design platform offering customized house plans and professional services.</p>
-            <a href="https://www.archimple.com" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://www.archimple.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
 
-        <!-- 7. Buyerseller (last item - now centered) -->
+        <!-- Buyerseller -->
         <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
           <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
             Buyerseller
@@ -298,7 +424,7 @@
             <h3 class="text-2xl font-bold mb-2">Buyerseller</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
             <p class="text-gray-300 mb-4 text-sm">Global B2B marketplace where sellers can list products and sell directly worldwide.</p>
-            <a href="https://www.buyerseller.ca" target="_blank" rel="noopener noreferrer" class="text-accent hover:underline font-medium">View Project →</a>
+            <a href="https://www.buyerseller.ca" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
           </div>
         </div>
       </div>
@@ -332,14 +458,14 @@
           mdsohelrana77773@gmail.com
         </a>
 
-        <a href="https://github.com/mdsohelrana71" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 hover:text-accent transition text-lg">
+        <a href="https://github.com/mdsohelrana71" target="_blank" class="flex items-center gap-3 hover:text-accent transition text-lg">
           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.03 1.54 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.84c.85.004 1.71.115 2.51.337 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.49C19.13 20.17 22 16.42 22 12c0-5.52-4.48-10-10-10z"/></svg>
           GitHub
         </a>
       </div>
 
       <div class="text-gray-500 text-sm mt-8">
-        © 2026 Md Sohel Rana • Built with passion & Tailwind CSS
+        © 2026 Md Sohel Rana
       </div>
     </div>
 
@@ -352,12 +478,16 @@
   </footer>
 
   <script>
+    // ────────────────────────────────────────
     // Mobile menu toggle
+    // ────────────────────────────────────────
     document.getElementById('mobile-toggle').addEventListener('click', () => {
       document.getElementById('mobile-menu').classList.toggle('hidden');
     });
 
-    // Back to Top visibility
+    // ────────────────────────────────────────
+    // Back to Top
+    // ────────────────────────────────────────
     const backToTop = document.getElementById('back-to-top');
     window.addEventListener('scroll', () => {
       if (window.scrollY > 500) {
@@ -367,9 +497,59 @@
       }
     });
 
-    // Smooth scroll to top
     backToTop.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ────────────────────────────────────────
+    // Dark / Light Mode Toggle
+    // ────────────────────────────────────────
+    const html = document.documentElement;
+    const themeIcons = document.querySelectorAll('.theme-icon');
+
+    function setTheme(theme) {
+      if (theme === 'light') {
+        html.classList.add('light');
+        localStorage.setItem('theme', 'light');
+        themeIcons.forEach(icon => icon.textContent = '☀️');
+      } else {
+        html.classList.remove('light');
+        localStorage.setItem('theme', 'dark');
+        themeIcons.forEach(icon => icon.textContent = '🌙');
+      }
+    }
+
+    // Load saved theme or respect system preference
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+      setTheme(savedTheme);
+    } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+      setTheme('light');
+    } else {
+      setTheme('dark');
+    }
+
+    // Toggle handlers
+    const toggles = [
+      document.getElementById('theme-toggle'),
+      document.getElementById('theme-toggle-mobile'),
+      document.getElementById('theme-toggle-mobile-menu')
+    ];
+
+    toggles.forEach(btn => {
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const isLight = html.classList.contains('light');
+          setTheme(isLight ? 'dark' : 'light');
+        });
+      }
+    });
+
+    // Listen for system theme changes (only if user didn't set manually)
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+      if (!localStorage.getItem('theme')) {
+        setTheme(e.matches ? 'dark' : 'light');
+      }
     });
   </script>
 
