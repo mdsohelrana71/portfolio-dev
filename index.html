@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MD SOHEL RANA | Web Developer</title>
   <link rel="icon" type="image/png" href="https://i.postimg.cc/pX8kXMPK/me.png">
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <script>
     tailwind.config = {
       theme: {
@@ -26,11 +27,15 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
   <style>
-    body { font-family: 'Inter', system-ui, sans-serif; }
-    
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
     .gradient-text {
       background: linear-gradient(90deg, #00f0ff, #ff00aa, #00ff9d);
       -webkit-background-clip: text;
@@ -43,6 +48,7 @@
       visibility: hidden;
       transition: all 0.3s ease;
     }
+
     #back-to-top.show {
       opacity: 1;
       visibility: visible;
@@ -65,12 +71,12 @@
     /* Light mode variables */
     html.light {
       --bg-darker: #f8f9fc;
-      --bg-dark:   #ffffff;
-      --card:      #f1f5f9;
+      --bg-dark: #ffffff;
+      --card: #f1f5f9;
       --text-main: #0f172a;
-      --text-light:#334155;
-      --text-muted:#64748b;
-      --border:    #cbd5e1;
+      --text-light: #334155;
+      --text-muted: #64748b;
+      --border: #cbd5e1;
     }
 
     html.light body {
@@ -78,12 +84,29 @@
       color: var(--text-main);
     }
 
-    html.light .bg-darker       { background-color: var(--bg-darker); }
-    html.light .bg-dark         { background-color: var(--bg-dark);   }
-    html.light .bg-card         { background-color: var(--card);     }
-    html.light .text-gray-200   { color: var(--text-main)    !important; }
-    html.light .text-gray-300   { color: var(--text-light)   !important; }
-    html.light .border-gray-800\/50 { border-color: var(--border) !important; }
+    html.light .bg-darker {
+      background-color: var(--bg-darker);
+    }
+
+    html.light .bg-dark {
+      background-color: var(--bg-dark);
+    }
+
+    html.light .bg-card {
+      background-color: var(--card);
+    }
+
+    html.light .text-gray-200 {
+      color: var(--text-main) !important;
+    }
+
+    html.light .text-gray-300 {
+      color: var(--text-light) !important;
+    }
+
+    html.light .border-gray-800\/50 {
+      border-color: var(--border) !important;
+    }
 
     /* Slightly adjusted gradient in light mode */
     html.light .gradient-text {
@@ -153,6 +176,7 @@
     }
   </style>
 </head>
+
 <body class="bg-darker text-gray-200 min-h-screen">
 
   <!-- Floating gradient orbs -->
@@ -166,13 +190,10 @@
   <nav class="fixed top-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-gray-800/50">
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
       <a href="#" class="flex items-center">
-        <img 
-          src="https://i.postimg.cc/pX8kXMPK/me.png" 
-          alt="MSR" 
-          class="w-11 h-11 rounded-full object-cover border-4 border-accent hover:border-accent-2 hover:shadow-lg hover:shadow-accent/40 transition-all duration-300"
-        >
+        <img src="https://i.postimg.cc/pX8kXMPK/me.png" alt="MSR"
+          class="w-11 h-11 rounded-full object-cover border-4 border-accent hover:border-accent-2 hover:shadow-lg hover:shadow-accent/40 transition-all duration-300">
       </a>
-      
+
       <div class="hidden md:flex items-center gap-6 text-sm font-medium">
         <a href="#about" class="hover:text-accent transition-colors">About</a>
         <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
@@ -180,17 +201,18 @@
         <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
 
         <!-- Theme Toggle (Desktop) -->
-        <button id="theme-toggle" class="text-gray-300 hover:text-accent transition text-xl px-1" title="Toggle dark/light mode">
+        <button id="theme-toggle" class="text-gray-300 hover:text-accent transition text-xl px-1"
+          title="Toggle dark/light mode">
           <span class="theme-icon">🌙</span>
         </button>
 
-        <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" 
-           target="_blank" rel="noopener noreferrer"
-           class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-5 py-2 rounded-lg hover:brightness-110 transition text-sm">
+        <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer"
+          class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-5 py-2 rounded-lg hover:brightness-110 transition text-sm">
           Resume
         </a>
       </div>
-      
+
       <div class="md:hidden flex items-center gap-4">
         <!-- Theme Toggle (Mobile) -->
         <button id="theme-toggle-mobile" class="text-accent text-2xl" title="Toggle theme">
@@ -212,9 +234,9 @@
           <span class="theme-icon">🌙</span> Toggle Theme
         </button>
 
-        <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" 
-           target="_blank" rel="noopener noreferrer"
-           class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-6 py-3 rounded-lg hover:brightness-110 transition text-center">
+        <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" target="_blank"
+          rel="noopener noreferrer"
+          class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-6 py-3 rounded-lg hover:brightness-110 transition text-center">
           Resume
         </a>
       </div>
@@ -230,21 +252,27 @@
           Web Developer
         </h1>
         <p class="text-lg sm:text-xl text-gray-300 mb-10 max-w-xl">
-          I aim to contribute effectively in a professional environment by leveraging my technical expertise and management skills to achieve targets and deliver high performance.
+          I aim to contribute effectively in a professional environment by leveraging my technical expertise and
+          management skills to achieve targets and deliver high performance.
         </p>
         <div class="flex flex-wrap gap-5">
-          <a href="#projects" class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-7 py-4 rounded-xl hover:brightness-110 transition shadow-lg shadow-accent/20">
+          <a href="#projects"
+            class="bg-gradient-to-r from-accent to-accent-2 text-black font-semibold px-7 py-4 rounded-xl hover:brightness-110 transition shadow-lg shadow-accent/20">
             View My Work
           </a>
-          <a href="#contact" class="border-2 border-accent text-accent font-semibold px-7 py-4 rounded-xl hover:bg-accent/10 transition">
+          <a href="#contact"
+            class="border-2 border-accent text-accent font-semibold px-7 py-4 rounded-xl hover:bg-accent/10 transition">
             Let's Talk →
           </a>
         </div>
       </div>
       <div class="relative hidden md:block">
-        <div class="absolute inset-0 bg-gradient-to-tr from-accent/20 via-accent-2/10 to-transparent rounded-3xl blur-2xl"></div>
+        <div
+          class="absolute inset-0 bg-gradient-to-tr from-accent/20 via-accent-2/10 to-transparent rounded-3xl blur-2xl">
+        </div>
         <div class="relative bg-card border border-gray-800 rounded-3xl p-4 shadow-2xl overflow-hidden">
-          <img src="https://i.postimg.cc/pX8kXMPK/me.png" alt="MD SOHEL RANA" class="w-full aspect-square object-cover rounded-2xl">
+          <img src="https://i.postimg.cc/pX8kXMPK/me.png" alt="MD SOHEL RANA"
+            class="w-full aspect-square object-cover rounded-2xl">
         </div>
       </div>
     </div>
@@ -256,8 +284,12 @@
       <h2 class="text-5xl font-bold mb-16 text-center gradient-text">About Me</h2>
       <div class="grid md:grid-cols-2 gap-12 lg:gap-16 items-start">
         <div class="space-y-6 text-lg text-gray-300 leading-relaxed">
-          <p>I aim to contribute effectively in a professional environment by leveraging my technical expertise and management skills to achieve targets and deliver high performance. I am eager to apply my creativity, innovative ideas, and problem-solving abilities to successfully accomplish projects and drive organizational growth.</p>
-          <p>With over 3 years of hands-on experience at <span class="company-name">Luminous Labs</span> (2022–2025), I specialize in full-stack web development using modern PHP/Laravel backends and React frontends.</p>
+          <p>I aim to contribute effectively in a professional environment by leveraging my technical expertise and
+            management skills to achieve targets and deliver high performance. I am eager to apply my creativity,
+            innovative ideas, and problem-solving abilities to successfully accomplish projects and drive organizational
+            growth.</p>
+          <p>With over 3 years of hands-on experience at <span class="company-name">Luminous Labs</span> (2022–2025), I
+            specialize in full-stack web development using modern PHP/Laravel backends and React frontends.</p>
           <p>Currently available for remote/freelance/full-time opportunities.</p>
         </div>
         <div class="bg-card border border-gray-800 rounded-2xl p-8">
@@ -266,7 +298,8 @@
             <li class="flex items-center gap-3"><span class="text-accent">→</span> Mirpur DOHS, Dhaka, Bangladesh</li>
             <li class="flex items-center gap-3"><span class="text-accent">→</span> 3+ years experience (2022–2025)</li>
             <li class="flex items-center gap-3"><span class="text-accent">→</span> Full-Stack Web Developer</li>
-            <li class="flex items-center gap-3"><span class="text-accent">→</span> PHP • Laravel • React • Tailwind • Bootstrap</li>
+            <li class="flex items-center gap-3"><span class="text-accent">→</span> PHP • Laravel • React • Tailwind •
+              Bootstrap</li>
             <li class="flex items-center gap-3"><span class="text-accent">→</span> Bangla & English</li>
           </ul>
         </div>
@@ -300,29 +333,53 @@
     <div class="max-w-6xl mx-auto px-6">
       <h2 class="text-5xl font-bold mb-16 text-center gradient-text">My Skill Set</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 justify-items-center">
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">⚡</div><h4 class="font-semibold text-xl mb-2">PHP</h4><p class="text-sm text-gray-400">Core Language</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">⚡</div>
+          <h4 class="font-semibold text-xl mb-2">PHP</h4>
+          <p class="text-sm text-gray-400">Core Language</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">🌐</div><h4 class="font-semibold text-xl mb-2">Laravel</h4><p class="text-sm text-gray-400">Framework</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">🌐</div>
+          <h4 class="font-semibold text-xl mb-2">Laravel</h4>
+          <p class="text-sm text-gray-400">Framework</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">🎨</div><h4 class="font-semibold text-xl mb-2">JavaScript / jQuery / AJAX</h4><p class="text-sm text-gray-400">Frontend</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">🎨</div>
+          <h4 class="font-semibold text-xl mb-2">JavaScript / jQuery / AJAX</h4>
+          <p class="text-sm text-gray-400">Frontend</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">🚀</div><h4 class="font-semibold text-xl mb-2">React</h4><p class="text-sm text-gray-400">Library</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">🚀</div>
+          <h4 class="font-semibold text-xl mb-2">React</h4>
+          <p class="text-sm text-gray-400">Library</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">🖌️</div><h4 class="font-semibold text-xl mb-2">CSS / Bootstrap / Tailwind</h4><p class="text-sm text-gray-400">Styling</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">🖌️</div>
+          <h4 class="font-semibold text-xl mb-2">CSS / Bootstrap / Tailwind</h4>
+          <p class="text-sm text-gray-400">Styling</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">💾</div><h4 class="font-semibold text-xl mb-2">MySQL / PostgreSQL</h4><p class="text-sm text-gray-400">Databases</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">💾</div>
+          <h4 class="font-semibold text-xl mb-2">MySQL / PostgreSQL</h4>
+          <p class="text-sm text-gray-400">Databases</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">🛠️</div><h4 class="font-semibold text-xl mb-2">GitHub / GitLab</h4><p class="text-sm text-gray-400">Version Control</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">🛠️</div>
+          <h4 class="font-semibold text-xl mb-2">GitHub / GitLab</h4>
+          <p class="text-sm text-gray-400">Version Control</p>
         </div>
-        <div class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
-          <div class="text-4xl mb-4">📋</div><h4 class="font-semibold text-xl mb-2">ClickUp / Usersnap / Trello</h4><p class="text-sm text-gray-400">Project Management</p>
+        <div
+          class="bg-card border border-gray-800 hover:border-accent/50 rounded-xl p-6 text-center transition-all hover:-translate-y-1 w-full max-w-xs">
+          <div class="text-4xl mb-4">📋</div>
+          <h4 class="font-semibold text-xl mb-2">ClickUp / Usersnap / Trello</h4>
+          <p class="text-sm text-gray-400">Project Management</p>
         </div>
       </div>
     </div>
@@ -332,99 +389,146 @@
   <section id="projects" class="py-32 border-t border-gray-800/50">
     <div class="max-w-7xl mx-auto px-6">
       <h2 class="text-5xl font-bold mb-16 text-center gradient-text">Featured Projects</h2>
-      
+
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-items-center">
         <!-- TextCRM -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://i.postimg.cc/sxMxcMFG/Text-CRM-Whats-App-First-CRM-for-Seamless-Customer-Engagement.png" alt="TextCRM" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/sxMxcMFG/Text-CRM-Whats-App-First-CRM-for-Seamless-Customer-Engagement.png"
+            alt="TextCRM" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">TextCRM</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • React • Tailwind • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Smart cloud-based CRM platform for managing customer communication and business growth.</p>
-            <a href="https://textcrm.chat" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Smart cloud-based CRM platform for managing customer communication and
+              business growth.</p>
+            <a href="https://textcrm.chat" target="_blank" class="text-accent hover:underline font-medium">View Project
+              →</a>
           </div>
         </div>
 
         <!-- Droptienda -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://cdn.prod.website-files.com/6779b569f567a08f9b4000a0/67af4ba646090d42f9613c61_70fd30afc311975c4db55e38e79f4e3d_droptienda-online-shop-fulfillment.webp" alt="Droptienda" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img
+            src="https://cdn.prod.website-files.com/6779b569f567a08f9b4000a0/67af4ba646090d42f9613c61_70fd30afc311975c4db55e38e79f4e3d_droptienda-online-shop-fulfillment.webp"
+            alt="Droptienda" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Droptienda</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • JavaScript • jQuery • AJAX • Bootstrap • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">All-in-one eCommerce platform to easily create, manage and grow online stores.</p>
-            <a href="https://www.droptienda.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">All-in-one eCommerce platform to easily create, manage and grow online
+              stores.</p>
+            <a href="https://www.dropmatix.com/droptienda" target="_blank" class="text-accent hover:underline font-medium">View
+              Project →</a>
           </div>
         </div>
 
         <!-- DHL Program -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://i.postimg.cc/q7Yv7khm/DHL.png" alt="DHL Program" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/q7Yv7khm/DHL.png" alt="DHL Program"
+            class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">DHL Program</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Referral program system that allows users to earn rewards by referring others to DHL's services.</p>
+            <p class="text-gray-300 mb-4 text-sm">Referral program system that allows users to earn rewards by referring
+              others to DHL's services.</p>
             <p class="text-gray-500 italic text-sm mt-2 font-medium">
               Access to the admin panel only (no public link available)
             </p>
           </div>
         </div>
 
+        <!-- MSR Store -->
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/Z5Zrn9c2/Home-MSR-Store.png" alt="MSR Store"
+            class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="p-5">
+            <h3 class="text-2xl font-bold mb-2">MSR Store</h3>
+            <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • MySQL • Bootstrap • JavaScript</p>
+            <p class="text-gray-300 mb-4 text-sm">A multi-template e-commerce platform with dynamic storefront customization, product management, order processing, shopping cart, wishlist, and a comprehensive admin panel.</p>
+            <p class="text-gray-500 italic text-sm mt-2 font-medium">
+              Admin panel access only (no public demo available)
+            </p>
+          </div>
+        </div>
+
         <!-- KobiBD -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://i.postimg.cc/XqGKqJz5/kaba-ba-da-data-kama-kaba-ba-da-data-kama.png" alt="KobiBD" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/XqGKqJz5/kaba-ba-da-data-kama-kaba-ba-da-data-kama.png" alt="KobiBD"
+            class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">KobiBD</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Online platform promoting Bangladeshi literature — connecting readers, books and authors.</p>
-            <a href="https://kobibd.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Online platform promoting Bangladeshi literature — connecting readers,
+              books and authors.</p>
+            <a href="https://kobibd.com" target="_blank" class="text-accent hover:underline font-medium">View Project
+              →</a>
           </div>
         </div>
 
         <!-- Nick -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://i.postimg.cc/t4wWV23V/NICK-E-commerce-Header-08-02-2026-02-18-PM.png" alt="Nick" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/t4wWV23V/NICK-E-commerce-Header-08-02-2026-02-18-PM.png" alt="Nick"
+            class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Nick</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Discover premium fashion for men, women, and kids with quality products and nationwide delivery across Bangladesh.</p>
-            <a href="https://nick.com.bd" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Discover premium fashion for men, women, and kids with quality
+              products and nationwide delivery across Bangladesh.</p>
+            <a href="https://nick.com.bd" target="_blank" class="text-accent hover:underline font-medium">View Project
+              →</a>
           </div>
         </div>
 
         <!-- Amaderhat -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <img src="https://i.postimg.cc/65PSM4K9/amaderhat.png" alt="Amaderhat" class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <img src="https://i.postimg.cc/65PSM4K9/amaderhat.png" alt="Amaderhat"
+            class="w-full h-56 object-cover group-hover:scale-110 transition-transform duration-500">
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Amaderhat</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Tailwind • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Online marketplace for high-quality sanitary products at competitive prices.</p>
-            <a href="https://amaderhat.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Online marketplace for high-quality sanitary products at competitive
+              prices.</p>
+            <a href="https://amaderhat.com" target="_blank" class="text-accent hover:underline font-medium">View Project
+              →</a>
           </div>
         </div>
 
         <!-- Archimple -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <div
+            class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
             Archimple
           </div>
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Archimple</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • MySQL • HTML • Bootstrap</p>
-            <p class="text-gray-300 mb-4 text-sm">Online architectural design platform offering customized house plans and professional services.</p>
-            <a href="https://www.archimple.com" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Online architectural design platform offering customized house plans
+              and professional services.</p>
+            <a href="https://www.archimple.com" target="_blank" class="text-accent hover:underline font-medium">View
+              Project →</a>
           </div>
         </div>
 
         <!-- Buyerseller -->
-        <div class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
-          <div class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
+        <div
+          class="group bg-card border border-gray-800 rounded-2xl overflow-hidden hover:border-accent/50 transition-all hover:-translate-y-2 w-full max-w-md">
+          <div
+            class="h-56 bg-gradient-to-br from-gray-800 to-gray-950 flex items-center justify-center text-5xl group-hover:scale-110 transition-transform duration-500">
             Buyerseller
           </div>
           <div class="p-5">
             <h3 class="text-2xl font-bold mb-2">Buyerseller</h3>
             <p class="text-gray-400 mb-2 text-sm">PHP • Laravel • Bootstrap • MySQL</p>
-            <p class="text-gray-300 mb-4 text-sm">Global B2B marketplace where sellers can list products and sell directly worldwide.</p>
-            <a href="https://www.buyerseller.ca" target="_blank" class="text-accent hover:underline font-medium">View Project →</a>
+            <p class="text-gray-300 mb-4 text-sm">Global B2B marketplace where sellers can list products and sell
+              directly worldwide.</p>
+            <a href="https://www.buyerseller.ca" target="_blank" class="text-accent hover:underline font-medium">View
+              Project →</a>
           </div>
         </div>
       </div>
@@ -432,7 +536,8 @@
   </section>
 
   <!-- Contact / Footer -->
-  <footer id="contact" class="py-20 border-t border-gray-800/50 bg-gradient-to-b from-dark via-darker to-black relative">
+  <footer id="contact"
+    class="py-20 border-t border-gray-800/50 bg-gradient-to-b from-dark via-darker to-black relative">
     <div class="max-w-5xl mx-auto px-6 text-center">
       <h2 class="text-5xl md:text-6xl font-bold mb-8 gradient-text">
         Let's Build Something Great
@@ -443,23 +548,34 @@
       </p>
 
       <a href="mailto:mdsohelrana77773@gmail.com"
-         class="inline-block bg-gradient-to-r from-accent to-accent-2 text-black font-bold text-lg px-10 py-5 rounded-full hover:brightness-110 transition transform hover:scale-105 shadow-xl shadow-accent/30 mb-12">
+        class="inline-block bg-gradient-to-r from-accent to-accent-2 text-black font-bold text-lg px-10 py-5 rounded-full hover:brightness-110 transition transform hover:scale-105 shadow-xl shadow-accent/30 mb-12">
         Get in Touch →
       </a>
 
       <div class="flex flex-wrap justify-center gap-8 md:gap-12 text-gray-300 mb-10">
         <a href="tel:01822982809" class="flex items-center gap-3 hover:text-accent transition text-lg">
-          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.32.57 3.57.57.55 0 1 .45 1 1v3.5c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 .11 1.25.3 2.45.67 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.32.57 3.57.57.55 0 1 .45 1 1v3.5c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 .11 1.25.3 2.45.67 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+          </svg>
           01822-982809
         </a>
 
-        <a href="mailto:mdsohelrana77773@gmail.com" class="flex items-center gap-3 hover:text-accent transition text-lg">
-          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        <a href="mailto:mdsohelrana77773@gmail.com"
+          class="flex items-center gap-3 hover:text-accent transition text-lg">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+          </svg>
           mdsohelrana77773@gmail.com
         </a>
 
-        <a href="https://github.com/mdsohelrana71" target="_blank" class="flex items-center gap-3 hover:text-accent transition text-lg">
-          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.03 1.54 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.84c.85.004 1.71.115 2.51.337 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.49C19.13 20.17 22 16.42 22 12c0-5.52-4.48-10-10-10z"/></svg>
+        <a href="https://github.com/mdsohelrana71" target="_blank"
+          class="flex items-center gap-3 hover:text-accent transition text-lg">
+          <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.03 1.54 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.84c.85.004 1.71.115 2.51.337 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.49C19.13 20.17 22 16.42 22 12c0-5.52-4.48-10-10-10z" />
+          </svg>
           GitHub
         </a>
       </div>
@@ -470,7 +586,8 @@
     </div>
 
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 z-50 bg-gradient-to-r from-accent to-accent-2 text-black p-4 rounded-full shadow-2xl hover:brightness-110 transition-all duration-300 focus:outline-none">
+    <button id="back-to-top"
+      class="fixed bottom-8 right-8 z-50 bg-gradient-to-r from-accent to-accent-2 text-black p-4 rounded-full shadow-2xl hover:brightness-110 transition-all duration-300 focus:outline-none">
       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
       </svg>
@@ -554,4 +671,5 @@
   </script>
 
 </body>
+
 </html>
