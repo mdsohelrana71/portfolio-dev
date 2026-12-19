@@ -99,6 +99,10 @@
       transform: translateY(0);
     }
 
+    #back-to-top-scroll-progress {
+      transition: stroke-dashoffset 80ms linear;
+    }
+
     .project-card:hover {
       box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.3), 0 20px 40px -10px rgba(0, 0, 0, 0.4);
     }
@@ -575,14 +579,30 @@
       </div>
     </div>
 
-    <!-- Back to Top -->
-    <button id="back-to-top"
-      class="fixed bottom-8 right-8 z-50 bg-gradient-to-r from-accent to-accent-2 text-dark p-3.5 rounded-full shadow-lg hover:opacity-90 transition-all">
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="fixed bottom-6 right-6 sm:bottom-8 sm:right-8 z-[60] w-16 h-16 rounded-full shadow-lg hover:scale-105 transition-all">
+    <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="29" fill="none" stroke="rgba(148,163,184,.25)" stroke-width="3" />
+      <circle id="back-to-top-scroll-progress" cx="32" cy="32" r="29" fill="none"
+        stroke="url(#scroll-progress-gradient)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="182.212" stroke-dashoffset="182.212" />
+      <defs>
+        <linearGradient id="scroll-progress-gradient" x1="0" y1="0" x2="64" y2="64">
+          <stop offset="0%" stop-color="#22d3ee" />
+          <stop offset="100%" stop-color="#a78bfa" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <span
+      class="absolute inset-[7px] grid place-items-center rounded-full bg-gradient-to-r from-accent to-accent-2 text-dark">
       <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
       </svg>
-    </button>
-  </footer>
+    </span>
+  </button>
 
   <script>
     // Mobile menu
@@ -601,10 +621,23 @@
 
     // Back to top
     const backToTop = document.getElementById('back-to-top');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 500) backToTop.classList.add('show');
+    const scrollProgress = document.getElementById('back-to-top-scroll-progress');
+    const progressCircumference = 2 * Math.PI * 29;
+    scrollProgress.style.strokeDasharray = progressCircumference;
+
+    const updateBackToTop = () => {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const scrollRange = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollRange > 0 ? Math.min(scrollTop / scrollRange, 1) : 0;
+
+      scrollProgress.style.strokeDashoffset = progressCircumference * (1 - progress);
+      if (scrollTop > 200) backToTop.classList.add('show');
       else backToTop.classList.remove('show');
-    });
+    };
+
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    window.addEventListener('resize', updateBackToTop);
+    updateBackToTop();
     backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
   </script>
 
