@@ -479,53 +479,69 @@
   </section>
 
   <!-- Contact -->
-  <footer id="contact" class="py-24 border-t border-gray-800/50 relative">
-    <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center">
-      <h2 class="text-4xl sm:text-5xl font-bold mb-6 gradient-text">Let's Build Something Great</h2>
-      <p class="text-lg text-gray-400 mb-10 max-w-xl mx-auto">
-        I'm currently available for freelance work and full-time opportunities.<br>
-        Feel free to reach out if you'd like to collaborate!
-      </p>
+  <footer id="contact"
+    class="relative border-t border-gray-800/60 bg-darker/80 backdrop-blur-sm overflow-hidden">
+    <div
+      class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-64 bg-accent/5 blur-[100px] pointer-events-none">
+    </div>
 
-      <a href="mailto:mdsohelrana77773@gmail.com"
-        class="inline-block bg-gradient-to-r from-accent to-accent-2 text-dark font-bold px-10 py-4 rounded-full hover:opacity-90 transition shadow-xl shadow-accent/25 mb-14">
-        Get in Touch →
-      </a>
-
-      <div class="flex flex-wrap justify-center gap-x-10 gap-y-6 text-gray-400">
-        <a href="tel:01822982809" class="flex items-center gap-2 hover:text-accent transition">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.25 1.12.37 2.32.57 3.57.57.55 0 1 .45 1 1v3.5c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 .11 1.25.3 2.45.67 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
-          </svg>
-          01822-982809
-        </a>
-        <a href="mailto:mdsohelrana77773@gmail.com" class="flex items-center gap-2 hover:text-accent transition">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-          </svg>
-          mdsohelrana77773@gmail.com
-        </a>
-        <a href="https://github.com/mdsohelrana71" target="_blank"
-          class="flex items-center gap-2 hover:text-accent transition">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.03 1.54 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.84c.85.004 1.71.115 2.51.337 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.49C19.13 20.17 22 16.42 22 12c0-5.52-4.48-10-10-10z" />
-          </svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/mdsohelrana71/" target="_blank"
-          class="flex items-center gap-2 hover:text-accent transition">
-          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52zM7.12 18.34H4.16V9h2.96v9.34zM5.64 7.72a1.72 1.72 0 110-3.44 1.72 1.72 0 010 3.44zm12.7 10.62h-2.96v-4.54c0-1.08-.02-2.47-1.51-2.47-1.51 0-1.74 1.18-1.74 2.39v4.62H9.17V9h2.84v1.28h.04c.4-.74 1.36-1.52 2.8-1.52 3 0 3.55 1.97 3.55 4.53v5.05h-.06z" />
-          </svg>
-          LinkedIn
+    <div class="relative max-w-6xl mx-auto px-5 sm:px-6 py-20 sm:py-24">
+      <div class="grid lg:grid-cols-[1fr_auto] gap-10 lg:gap-16 items-end pb-14">
+        <div>
+          <p class="text-sm font-semibold tracking-[0.25em] uppercase text-accent mb-4">Have a project?</p>
+          <h2 class="text-4xl sm:text-5xl font-bold leading-tight mb-5">
+            Let's build something <span class="gradient-text">great</span>
+          </h2>
+          <p class="text-gray-400 max-w-xl leading-relaxed">
+            I'm available for freelance work and full-time opportunities. Reach out and let's turn your idea into a
+            polished, reliable product.
+          </p>
+        </div>
+        <a href="mailto:mdsohelrana77773@gmail.com"
+          class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-accent to-accent-2 text-dark font-bold px-8 py-4 rounded-xl hover:-translate-y-0.5 hover:shadow-xl hover:shadow-accent/20 transition-all whitespace-nowrap">
+          Get in Touch
+          <span aria-hidden="true">→</span>
         </a>
       </div>
 
-      <p class="text-gray-600 text-sm mt-12">© 2026 Md Sohel Rana</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pb-12">
+        <a href="tel:01822982809"
+          class="group min-w-0 flex items-center gap-3 rounded-xl border border-gray-800/80 bg-card/60 px-4 py-4 hover:border-accent/50 transition">
+          <span class="text-accent" aria-hidden="true">☎</span>
+          <div class="min-w-0">
+            <p class="text-xs text-gray-500">Phone</p>
+            <p class="text-sm text-gray-300 group-hover:text-accent transition truncate">01822-982809</p>
+          </div>
+        </a>
+        <a href="mailto:mdsohelrana77773@gmail.com"
+          class="group min-w-0 flex items-center gap-3 rounded-xl border border-gray-800/80 bg-card/60 px-4 py-4 hover:border-accent/50 transition">
+          <span class="text-accent" aria-hidden="true">✉</span>
+          <div class="min-w-0">
+            <p class="text-xs text-gray-500">Email</p>
+            <p class="text-sm text-gray-300 group-hover:text-accent transition ">mdsohelrana77773@gmail.com</p>
+          </div>
+        </a>
+        <a href="https://github.com/mdsohelrana71" target="_blank" rel="noopener"
+          class="group min-w-0 flex items-center gap-3 rounded-xl border border-gray-800/80 bg-card/60 px-4 py-4 text-gray-300 hover:border-accent/50 hover:text-accent transition">
+          <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.03 1.54 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0112 6.84c.85.004 1.71.115 2.51.337 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.57.69.49C19.13 20.17 22 16.42 22 12c0-5.52-4.48-10-10-10z" />
+          </svg>
+          <span class="text-sm font-medium">GitHub</span>
+        </a>
+        <a href="https://www.linkedin.com/in/mdsohelrana71/" target="_blank" rel="noopener"
+          class="group min-w-0 flex items-center gap-3 rounded-xl border border-gray-800/80 bg-card/60 px-4 py-4 text-gray-300 hover:border-accent/50 hover:text-accent transition">
+          <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52zM7.12 18.34H4.16V9h2.96v9.34zM5.64 7.72a1.72 1.72 0 110-3.44 1.72 1.72 0 010 3.44zm12.7 10.62h-2.96v-4.54c0-1.08-.02-2.47-1.51-2.47-1.51 0-1.74 1.18-1.74 2.39v4.62H9.17V9h2.84v1.28h.04c.4-.74 1.36-1.52 2.8-1.52 3 0 3.55 1.97 3.55 4.53v5.05h-.06z" />
+          </svg>
+          <span class="text-sm font-medium">LinkedIn</span>
+        </a>
+      </div>
+
+      <div class="border-t border-gray-800/70 pt-6 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm text-gray-500 text-center">
+          <p>© 2026 Md Sohel Rana. All rights reserved.</p>
+      </div>
     </div>
 
     <!-- Back to Top -->
