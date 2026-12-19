@@ -52,17 +52,17 @@
       pointer-events: none;
     }
 
-    body > section,
-    body > footer {
+    body>section,
+    body>footer {
       position: relative;
       z-index: 10;
     }
 
-    body > nav {
+    body>nav {
       z-index: 50;
     }
 
-    body > .ambient-background {
+    body>.ambient-background {
       z-index: 1;
     }
 
@@ -126,10 +126,11 @@
       <a href="#" class="flex items-center gap-3 group">
         <img src="https://i.postimg.cc/9MtScyYF/me.png" alt="MSR"
           class="w-10 h-10 rounded-full object-cover border-2 border-accent/60 group-hover:border-accent transition-all duration-300 shadow-lg shadow-accent/20">
-        
-      <span class="inline-block text-[17px] font-bold tracking-wider bg-gradient-to-r from-[#22d3ee] via-[#a78bfa] to-[#34d399] bg-clip-text text-transparent group-hover:brightness-125 transition-all duration-300">
-        MD SOHEL RANA
-      </span>
+
+        <span
+          class="inline-block text-[17px] font-bold tracking-wider bg-gradient-to-r from-[#22d3ee] via-[#a78bfa] to-[#34d399] bg-clip-text text-transparent group-hover:brightness-125 transition-all duration-300">
+          MD SOHEL RANA
+        </span>
       </a>
 
       <div class="hidden md:flex items-center gap-7 text-sm font-medium">
@@ -191,8 +192,7 @@
       </div>
 
       <div class="relative hidden lg:block">
-        <div
-          class="absolute">
+        <div class="absolute">
         </div>
         <div class="relative overflow-hidden">
           <img src="https://i.postimg.cc/9MtScyYF/me.png" alt="MD SOHEL RANA"
@@ -248,7 +248,8 @@
             <li class="flex gap-3"><span class="text-accent shrink-0">→</span> Mirpur DOHS, Dhaka, Bangladesh</li>
             <li class="flex gap-3"><span class="text-accent shrink-0">→</span> 3+ years experience (2022–2025)</li>
             <li class="flex gap-3"><span class="text-accent shrink-0">→</span> Full-Stack Web Developer</li>
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> PHP • Laravel • React • Tailwind • Bootstrap</li>
+            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> PHP • Laravel • React • Tailwind •
+              Bootstrap</li>
             <li class="flex gap-3"><span class="text-accent shrink-0">→</span> Bangla & English</li>
           </ul>
         </div>
@@ -502,10 +503,8 @@
   </section>
 
   <!-- Contact -->
-  <footer id="contact"
-    class="relative border-t border-gray-800/60 bg-darker/80 backdrop-blur-sm overflow-hidden">
-    <div
-      class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-64 bg-accent/5 blur-[100px] pointer-events-none">
+  <footer id="contact" class="relative border-t border-gray-800/60 bg-darker/80 backdrop-blur-sm overflow-hidden">
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-64 bg-accent/5 blur-[100px] pointer-events-none">
     </div>
 
     <div class="relative max-w-6xl mx-auto px-5 sm:px-6 pt-7 pb-10 sm:py-16">
@@ -574,8 +573,9 @@
         </a>
       </div>
 
-      <div class="border-t border-gray-800/70 pt-6 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm text-gray-500 text-center">
-          <p>© 2026 Md Sohel Rana. All rights reserved.</p>
+      <div
+        class="border-t border-gray-800/70 pt-6 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm text-gray-500 text-center">
+        <p>© 2026 Md Sohel Rana. All rights reserved.</p>
       </div>
     </div>
 
@@ -587,8 +587,8 @@
     <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
       <circle cx="32" cy="32" r="29" fill="none" stroke="rgba(148,163,184,.25)" stroke-width="3" />
       <circle id="back-to-top-scroll-progress" cx="32" cy="32" r="29" fill="none"
-        stroke="url(#scroll-progress-gradient)" stroke-width="3" stroke-linecap="round"
-        stroke-dasharray="182.212" stroke-dashoffset="182.212" />
+        stroke="url(#scroll-progress-gradient)" stroke-width="3" stroke-linecap="round" stroke-dasharray="182.212"
+        stroke-dashoffset="182.212" />
       <defs>
         <linearGradient id="scroll-progress-gradient" x1="0" y1="0" x2="64" y2="64">
           <stop offset="0%" stop-color="#22d3ee" />
@@ -645,7 +645,7 @@
   <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
 
   <script>
-  VANTA.NET({
+    VANTA.NET({
       el: "#vanta-background",
       mouseControls: true,
       touchControls: true,
@@ -660,7 +660,7 @@
       maxDistance: 20.00,
       spacing: 18.00,
       showDots: true
-  });
+    });
   </script>
 </body>
 
