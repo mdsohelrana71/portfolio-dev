@@ -86,6 +86,31 @@
       -webkit-backdrop-filter: blur(16px);
     }
 
+    .nav-link,
+    .nav-mobile-link {
+      position: relative;
+    }
+
+    .nav-link::after,
+    .nav-mobile-link::after {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: #22d3ee;
+      transform: translateX(-50%);
+      transition: width 0.25s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.nav-link-active::after,
+    .nav-mobile-link:hover::after,
+    .nav-mobile-link.nav-mobile-active::after {
+      width: 65%;
+    }
+
     #back-to-top {
       opacity: 0;
       visibility: hidden;
@@ -133,34 +158,46 @@
         </span>
       </a>
 
-      <div class="hidden md:flex items-center gap-7 text-sm font-medium">
-        <a href="#about" class="hover:text-accent transition-colors">About</a>
-        <a href="#skills" class="hover:text-accent transition-colors">Skills</a>
-        <a href="#projects" class="hover:text-accent transition-colors">Projects</a>
-        <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+      <div class="hidden md:flex items-center gap-2 text-sm font-medium">
+        <a href="#about" class="nav-link px-3 py-2 hover:text-accent transition-all">About</a>
+        <a href="#skills" class="nav-link px-3 py-2 hover:text-accent transition-all">Skills</a>
+        <a href="#projects" class="nav-link px-3 py-2 hover:text-accent transition-all">Projects</a>
+        <a href="#contact" class="nav-link px-3 py-2 hover:text-accent transition-all">Contact</a>
 
         <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" target="_blank"
           rel="noopener"
-          class="bg-gradient-to-r from-accent to-accent-2 text-dark font-semibold px-5 py-2 rounded-xs hover:opacity-90 transition text-sm">
-          Resume
+          class="ml-2 inline-flex items-center gap-2 border border-accent/70 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent hover:bg-accent hover:text-dark transition-all">
+          <span>Resume</span>
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l4-4m-4 4l-4-4M5 21h14" />
+          </svg>
         </a>
       </div>
 
       <div class="md:hidden flex items-center gap-4">
-        <button id="mobile-toggle" class="text-2xl text-accent">☰</button>
+        <button id="mobile-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          class="grid h-10 w-10 place-items-center border border-accent/40 text-accent transition hover:bg-accent/10">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"
+            aria-hidden="true">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
       </div>
     </div>
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden border-t border-gray-800/60 bg-dark/95 backdrop-blur-xl">
-      <div class="px-5 py-6 flex flex-col gap-5 text-base font-medium">
-        <a href="#about" class="hover:text-accent">About</a>
-        <a href="#skills" class="hover:text-accent">Skills</a>
-        <a href="#projects" class="hover:text-accent">Projects</a>
-        <a href="#contact" class="hover:text-accent">Contact</a>
+      <div class="mx-auto max-w-6xl px-5 py-4 flex flex-col gap-1 text-sm font-medium">
+        <a href="#about" class="nav-mobile-link px-3 py-3 text-gray-300 hover:text-accent transition">About</a>
+        <a href="#skills" class="nav-mobile-link px-3 py-3 text-gray-300 hover:text-accent transition">Skills</a>
+        <a href="#projects" class="nav-mobile-link px-3 py-3 text-gray-300 hover:text-accent transition">Projects</a>
+        <a href="#contact" class="nav-mobile-link px-3 py-3 text-gray-300 hover:text-accent transition">Contact</a>
         <a href="https://drive.google.com/file/d/1vnSvZWg2wK3FxarW2VF7ZuFH32Z9u0fF/view?usp=sharing" target="_blank"
-          class="bg-gradient-to-r from-accent to-accent-2 text-dark font-semibold px-5 py-3 rounded-lg text-center">
-          Resume
+          class="mt-3 inline-flex items-center justify-center gap-2 border border-accent/70 bg-accent/10 px-5 py-2.5 font-semibold text-accent hover:bg-accent hover:text-dark transition-all">
+          <span>Resume</span>
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0l4-4m-4 4l-4-4M5 21h14" />
+          </svg>
         </a>
       </div>
     </div>
@@ -191,13 +228,33 @@
         </div>
       </div>
 
-      <div class="relative hidden lg:block">
-        <div class="absolute">
-        </div>
-        <div class="relative overflow-hidden">
+      <div class="relative hidden lg:flex h-[420px] items-center justify-center">
+        <div class="absolute h-[360px] w-[360px] rounded-full border border-dashed border-accent/25"></div>
+
+        <div class="relative h-72 w-72">
+          <div class="absolute inset-0 rounded-full border border-accent/20"></div>
           <img src="https://i.postimg.cc/9MtScyYF/me.png" alt="MD SOHEL RANA"
-            class="w-full aspect-square object-cover rounded-2xl">
+            class="relative h-full w-full object-contain object-center drop-shadow-[0_20px_35px_rgba(0,0,0,.45)]">
         </div>
+
+        <span class="absolute top-1 left-1/2 grid h-12 w-12 -translate-x-1/2 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="PHP">
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" class="h-6 w-6">
+        </span>
+        <span class="absolute right-3 top-[72px] grid h-12 w-12 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="Laravel">
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" class="h-6 w-6">
+        </span>
+        <span class="absolute bottom-[72px] right-3 grid h-12 w-12 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="React">
+          <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" class="h-6 w-6">
+        </span>
+        <span class="absolute bottom-1 left-1/2 grid h-12 w-12 -translate-x-1/2 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="JavaScript">
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="h-6 w-6">
+        </span>
+        <span class="absolute bottom-[72px] left-3 grid h-12 w-12 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="Git">
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" class="h-6 w-6">
+        </span>
+        <span class="absolute left-3 top-[72px] grid h-12 w-12 place-items-center rounded-full border border-gray-700 bg-card shadow-lg" title="MySQL">
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" class="h-6 w-6">
+        </span>
       </div>
     </div>
   </section>
@@ -206,7 +263,7 @@
   <section id="about" class="pt-7 pb-10 sm:py-16 border-t border-gray-800/50">
     <div class="max-w-6xl mx-auto px-5 sm:px-6">
       <div class="mb-10 text-center">
-        <h2 class="text-3xl sm:text-4xl font-bold gradient-text uppercase">ABOUT ME</h2>
+        <h2 class="text-3xl sm:text-4xl font-bold text-accent uppercase">ABOUT ME</h2>
         <div class="mx-auto mt-3 flex w-40 sm:w-56 items-center gap-2">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent to-accent"></span>
           <span class="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_rgba(34,211,238,.8)]"></span>
@@ -264,7 +321,7 @@
 
       <!-- Education -->
       <div class="mt-10 sm:mt-12">
-        <h3 class="text-2xl font-bold mb-6 gradient-text">Education</h3>
+        <h3 class="text-xl font-bold mb-6 gradient-text uppercase">Education</h3>
         <div class="grid sm:grid-cols-3 gap-5">
           <div class="bg-card/60 border border-gray-800 rounded-xl p-5 hover:border-accent/40 transition">
             <h4 class="font-semibold mb-1">SSC</h4>
@@ -287,10 +344,10 @@
   </section>
 
   <!-- Skills -->
-  <section id="skills" class="pt-7 pb-10 sm:py-16 bg-dark/40 border-t border-gray-800/50">
+  <section id="skills" class="pt-7 pb-10 sm:py-16 bg-dark/40 border-t-2 border-gray-700/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-6">
       <div class="mb-10 text-center">
-        <h2 class="text-3xl sm:text-4xl font-bold gradient-text uppercase">MY SKILL SET</h2>
+        <h2 class="text-3xl sm:text-4xl font-bold text-accent uppercase">MY SKILL SET</h2>
         <div class="mx-auto mt-3 flex w-40 sm:w-56 items-center gap-2">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent to-accent"></span>
           <span class="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_rgba(34,211,238,.8)]"></span>
@@ -344,7 +401,7 @@
         <div
           class="bg-card border border-gray-800 hover:border-accent/40 rounded-xl p-5 text-center transition hover:-translate-y-1">
           <div class="text-3xl mb-3">📋</div>
-          <h4 class="font-semibold">ClickUp / Trello</h4>
+          <h4 class="font-semibold">ClickUp / Usersnap / Trello</h4>
           <p class="text-xs text-gray-500 mt-1">Project Management</p>
         </div>
       </div>
@@ -352,10 +409,10 @@
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="pt-7 pb-10 sm:py-16 border-t border-gray-800/50">
+  <section id="projects" class="pt-7 pb-10 sm:py-16 border-t-2 border-gray-700/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-6">
       <div class="mb-10 text-center">
-        <h2 class="text-3xl sm:text-4xl font-bold gradient-text uppercase">FEATURED PROJECTS</h2>
+        <h2 class="text-3xl sm:text-4xl font-bold text-accent uppercase">FEATURED PROJECTS</h2>
         <div class="mx-auto mt-3 flex w-40 sm:w-56 items-center gap-2">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent to-accent"></span>
           <span class="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_rgba(34,211,238,.8)]"></span>
@@ -524,7 +581,7 @@
   </section>
 
   <!-- Contact -->
-  <footer id="contact" class="relative border-t border-gray-800/60 bg-darker/80 backdrop-blur-sm overflow-hidden">
+  <footer id="contact" class="relative border-t-2 border-gray-700/70 bg-darker/80 backdrop-blur-sm overflow-hidden">
     <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-64 bg-accent/5 blur-[100px] pointer-events-none">
     </div>
 
@@ -602,9 +659,19 @@
 
   </footer>
 
+  <!-- WhatsApp -->
+  <a href="https://wa.me/8801822982809" target="_blank" rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    class="fixed bottom-[62px] right-5 sm:bottom-[86px] sm:right-8 z-[60] grid h-9 w-9 sm:h-12 sm:w-12 place-items-center rounded-full bg-[#25D366] text-white ring-2 ring-[#25D366]/30 transition-transform hover:scale-105">
+    <svg class="h-4.5 w-4.5 sm:h-6 sm:w-6" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M19.11 17.44c-.27-.14-1.58-.78-1.82-.87-.25-.09-.43-.14-.61.14-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.46.09-.18.05-.34-.02-.48-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.96.94-.96 2.28 0 1.34.98 2.64 1.12 2.82.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.58.66.21 1.26.18 1.73.11.53-.08 1.58-.65 1.81-1.27.22-.62.22-1.16.16-1.27-.07-.11-.25-.18-.52-.32z" />
+      <path d="M16.04 3C8.86 3 3.02 8.82 3.02 15.98c0 2.28.6 4.51 1.74 6.47L3 29l6.72-1.76a13.01 13.01 0 006.32 1.62h.01c7.17 0 13.01-5.82 13.01-12.98C29.06 8.82 23.22 3 16.04 3zm0 23.55h-.01a10.82 10.82 0 01-5.52-1.51l-.39-.23-3.99 1.05 1.07-3.89-.26-.4a10.88 10.88 0 01-1.67-5.59c0-6.02 4.91-10.92 10.77-10.92 2.87 0 5.57 1.12 7.6 3.14a10.66 10.66 0 013.15 7.57c0 6.02-4.91 10.78-10.75 10.78z" />
+    </svg>
+  </a>
+
   <!-- Back to Top -->
   <button id="back-to-top" type="button" aria-label="Back to top"
-    class="fixed bottom-5 right-5 sm:bottom-8 sm:right-8 z-[60] w-12 h-12 sm:w-16 sm:h-16 rounded-full shadow-lg hover:scale-105 transition-all">
+    class="fixed bottom-5 right-5 sm:bottom-8 sm:right-8 z-[60] w-9 h-9 sm:w-12 sm:h-12 rounded-full shadow-lg hover:scale-105 transition-all">
     <svg class="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 64 64" aria-hidden="true">
       <circle cx="32" cy="32" r="29" fill="none" stroke="rgba(148,163,184,.25)" stroke-width="3" />
       <circle id="back-to-top-scroll-progress" cx="32" cy="32" r="29" fill="none"
@@ -618,8 +685,8 @@
       </defs>
     </svg>
     <span
-      class="absolute inset-[5px] sm:inset-[7px] grid place-items-center rounded-full bg-gradient-to-r from-accent to-accent-2 text-dark">
-      <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+      class="absolute inset-[4px] sm:inset-[6px] grid place-items-center rounded-full bg-gradient-to-r from-accent to-accent-2 text-dark">
+      <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 10l7-7m0 0l7 7m-7-7v18" />
       </svg>
     </span>
@@ -632,13 +699,46 @@
 
     mobileToggle.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
+      mobileToggle.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
     });
 
     mobileMenu.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => {
         mobileMenu.classList.add('hidden');
+        mobileToggle.setAttribute('aria-expanded', 'false');
       });
     });
+
+    const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+    const setActiveNav = (sectionId) => {
+      navLinks.forEach((link) => {
+        const isActive = link.getAttribute('href') === `#${sectionId}`;
+        link.classList.toggle('text-accent', isActive);
+        link.classList.toggle('nav-link-active', isActive && link.classList.contains('nav-link'));
+        link.classList.toggle('nav-mobile-active', isActive && link.classList.contains('nav-mobile-link'));
+        link.classList.toggle('bg-accent/10', isActive && Boolean(link.closest('#mobile-menu')));
+      });
+    };
+
+    const observedSections = ['about', 'skills', 'projects', 'contact']
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    const updateActiveNav = () => {
+      const marker = window.scrollY + window.innerHeight * 0.35;
+      let activeSection = '';
+
+      observedSections.forEach((section) => {
+        if (section.offsetTop <= marker) activeSection = section.id;
+      });
+
+      setActiveNav(activeSection);
+    };
+
+    window.addEventListener('scroll', updateActiveNav, { passive: true });
+    window.addEventListener('resize', updateActiveNav);
+    updateActiveNav();
 
     // Back to top
     const backToTop = document.getElementById('back-to-top');
