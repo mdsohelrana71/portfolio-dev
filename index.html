@@ -195,6 +195,58 @@
       transform: translate(-50%, 0) rotate(45deg);
     }
 
+    .hero-orbit-ring {
+      width: 270px;
+      height: 270px;
+    }
+
+    .hero-profile {
+      width: 208px;
+      height: 208px;
+    }
+
+    .hero-skill {
+      width: 36px;
+      height: 36px;
+      transform: translate(-50%, -50%);
+    }
+
+    .hero-pos-php { left: 50%; top: 8%; }
+    .hero-pos-laravel { left: 74%; top: 23%; }
+    .hero-pos-react { left: 86%; top: 50%; }
+    .hero-pos-tailwind { left: 74%; top: 77%; }
+    .hero-pos-postgres { left: 62%; top: 94%; }
+    .hero-pos-js { left: 38%; top: 94%; }
+    .hero-pos-git { left: 26%; top: 77%; }
+    .hero-pos-bootstrap { left: 14%; top: 50%; }
+    .hero-pos-mysql { left: 26%; top: 23%; }
+
+    @media (min-width: 1024px) {
+      .hero-orbit-ring {
+        width: 360px;
+        height: 360px;
+      }
+
+      .hero-profile {
+        width: 288px;
+        height: 288px;
+      }
+
+      .hero-skill {
+        width: 48px;
+        height: 48px;
+      }
+
+      .hero-pos-laravel { left: 73%; top: 23%; }
+      .hero-pos-react { left: 81%; top: 50%; }
+      .hero-pos-tailwind { left: 73%; top: 77%; }
+      .hero-pos-postgres { left: 61%; top: 94%; }
+      .hero-pos-js { left: 39%; top: 94%; }
+      .hero-pos-git { left: 27%; top: 77%; }
+      .hero-pos-bootstrap { left: 19%; top: 50%; }
+      .hero-pos-mysql { left: 27%; top: 23%; }
+    }
+
     #back-to-top {
       opacity: 0;
       visibility: hidden;
@@ -336,41 +388,40 @@
         </div>
       </div>
 
-      <div class="relative hidden lg:flex h-[420px] items-center justify-center">
-        <div class="absolute h-[360px] w-[360px] rounded-full border border-dashed border-accent/30 shadow-[0_0_35px_rgba(34,211,238,.05)]"></div>
-
-        <div class="relative h-72 w-72">
+      <div class="hero-orbit relative flex h-[340px] w-full items-center justify-center lg:h-[420px]">
+        <div class="hero-orbit-ring absolute rounded-full border border-dashed border-accent/30"></div>
+        <div class="hero-profile relative">
           <div class="absolute inset-0 rounded-full border border-accent/20 bg-accent/[0.025] shadow-[0_0_45px_rgba(34,211,238,.08)]"></div>
           <img src="https://i.postimg.cc/9MtScyYF/me.png" alt="MD SOHEL RANA"
             class="relative h-full w-full object-contain object-center drop-shadow-[0_20px_35px_rgba(0,0,0,.45)]">
         </div>
 
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent/40 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(34,211,238,.16)]" style="left: calc(50% + 0px); top: calc(50% - 170px);" data-tooltip="PHP">
-          <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-accent/40 bg-gradient-to-br from-card to-gray-900 hero-pos-php" data-tooltip="PHP">
+          <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-red-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(239,68,68,.14)]" style="left: calc(50% + 130px); top: calc(50% - 130px);" data-tooltip="Laravel">
-          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-red-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-laravel" data-tooltip="Laravel">
+          <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(97,218,251,.14)]" style="left: calc(50% + 167px); top: calc(50% - 30px);" data-tooltip="React">
-          <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-cyan-300/30 bg-gradient-to-br from-card to-gray-900 hero-pos-react" data-tooltip="React">
+          <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(6,182,212,.14)]" style="left: calc(50% + 147px); top: calc(50% + 85px);" data-tooltip="Tailwind CSS">
-          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" class="h-5 w-5">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-cyan-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-tailwind" data-tooltip="Tailwind CSS">
+          <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" class="h-4 w-4 lg:h-5 lg:w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(65,105,225,.14)]" style="left: calc(50% + 58px); top: calc(50% + 160px);" data-tooltip="PostgreSQL">
-          <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" class="h-5 w-5">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-postgres" data-tooltip="PostgreSQL">
+          <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" class="h-4 w-4 lg:h-5 lg:w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-yellow-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(250,204,21,.12)]" style="left: calc(50% - 58px); top: calc(50% + 160px);" data-tooltip="JavaScript">
-          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-yellow-300/30 bg-gradient-to-br from-card to-gray-900 hero-pos-js" data-tooltip="JavaScript">
+          <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-orange-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(240,80,50,.14)]" style="left: calc(50% - 147px); top: calc(50% + 85px);" data-tooltip="Git">
-          <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-orange-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-git" data-tooltip="Git">
+          <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-violet-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(121,82,179,.14)]" style="left: calc(50% - 167px); top: calc(50% - 30px);" data-tooltip="Bootstrap">
-          <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" class="h-5 w-5">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-violet-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-bootstrap" data-tooltip="Bootstrap">
+          <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" class="h-4 w-4 lg:h-5 lg:w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(68,121,161,.14)]" style="left: calc(50% - 130px); top: calc(50% - 130px);" data-tooltip="MySQL">
-          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" class="h-6 w-6">
+        <span class="skill-orbit hero-skill absolute grid place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 hero-pos-mysql" data-tooltip="MySQL">
+          <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" class="h-5 w-5 lg:h-6 lg:w-6">
         </span>
       </div>
     </div>
