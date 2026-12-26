@@ -136,11 +136,63 @@
 
     .skill-orbit {
       transition: scale 0.3s ease, filter 0.3s ease;
+      cursor: pointer;
     }
 
     .skill-orbit:hover {
       scale: 1.08;
       filter: brightness(1.12);
+    }
+
+    .skill-orbit::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% + 10px);
+      transform: translate(-50%, 5px);
+      padding: 5px 9px;
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      border-radius: 6px;
+      background: rgba(17, 24, 39, 0.96);
+      color: #22d3ee;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      z-index: 20;
+    }
+
+    .skill-orbit::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: calc(100% + 5px);
+      width: 7px;
+      height: 7px;
+      background: #111827;
+      border-right: 1px solid rgba(34, 211, 238, 0.35);
+      border-bottom: 1px solid rgba(34, 211, 238, 0.35);
+      transform: translate(-50%, 5px) rotate(45deg);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      z-index: 21;
+    }
+
+    .skill-orbit:hover::after,
+    .skill-orbit:hover::before {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    .skill-orbit:hover::before {
+      transform: translate(-50%, 0) rotate(45deg);
     }
 
     #back-to-top {
@@ -293,31 +345,31 @@
             class="relative h-full w-full object-contain object-center drop-shadow-[0_20px_35px_rgba(0,0,0,.45)]">
         </div>
 
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent/40 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(34,211,238,.16)]" style="left: calc(50% + 0px); top: calc(50% - 170px);" title="PHP">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-accent/40 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(34,211,238,.16)]" style="left: calc(50% + 0px); top: calc(50% - 170px);" data-tooltip="PHP">
           <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" class="h-6 w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-red-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(239,68,68,.14)]" style="left: calc(50% + 130px); top: calc(50% - 130px);" title="Laravel">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-red-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(239,68,68,.14)]" style="left: calc(50% + 130px); top: calc(50% - 130px);" data-tooltip="Laravel">
           <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="Laravel" class="h-6 w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(97,218,251,.14)]" style="left: calc(50% + 167px); top: calc(50% - 30px);" title="React">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(97,218,251,.14)]" style="left: calc(50% + 167px); top: calc(50% - 30px);" data-tooltip="React">
           <img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" class="h-6 w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(6,182,212,.14)]" style="left: calc(50% + 147px); top: calc(50% + 85px);" title="Tailwind CSS">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-cyan-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(6,182,212,.14)]" style="left: calc(50% + 147px); top: calc(50% + 85px);" data-tooltip="Tailwind CSS">
           <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" class="h-5 w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(65,105,225,.14)]" style="left: calc(50% + 58px); top: calc(50% + 160px);" title="PostgreSQL">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(65,105,225,.14)]" style="left: calc(50% + 58px); top: calc(50% + 160px);" data-tooltip="PostgreSQL">
           <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" class="h-5 w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-yellow-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(250,204,21,.12)]" style="left: calc(50% - 58px); top: calc(50% + 160px);" title="JavaScript">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-yellow-300/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(250,204,21,.12)]" style="left: calc(50% - 58px); top: calc(50% + 160px);" data-tooltip="JavaScript">
           <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" class="h-6 w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-orange-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(240,80,50,.14)]" style="left: calc(50% - 147px); top: calc(50% + 85px);" title="Git">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-orange-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(240,80,50,.14)]" style="left: calc(50% - 147px); top: calc(50% + 85px);" data-tooltip="Git">
           <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" class="h-6 w-6">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-violet-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(121,82,179,.14)]" style="left: calc(50% - 167px); top: calc(50% - 30px);" title="Bootstrap">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-violet-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(121,82,179,.14)]" style="left: calc(50% - 167px); top: calc(50% - 30px);" data-tooltip="Bootstrap">
           <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="Bootstrap" class="h-5 w-5">
         </span>
-        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(68,121,161,.14)]" style="left: calc(50% - 130px); top: calc(50% - 130px);" title="MySQL">
+        <span class="skill-orbit absolute grid h-12 w-12 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-blue-400/30 bg-gradient-to-br from-card to-gray-900 shadow-[0_8px_24px_rgba(68,121,161,.14)]" style="left: calc(50% - 130px); top: calc(50% - 130px);" data-tooltip="MySQL">
           <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" class="h-6 w-6">
         </span>
       </div>
