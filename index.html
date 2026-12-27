@@ -13,9 +13,9 @@
       theme: {
         extend: {
           colors: {
-            accent: '#22d3ee',
-            'accent-2': '#a78bfa',
-            'accent-3': '#34d399',
+            accent: '#22D3EE',
+            'accent-2': '#A78BFA',
+            'accent-3': '#A78BFA',
             dark: '#0b0f19',
             darker: '#06080f',
             card: '#111827',
@@ -37,7 +37,7 @@
 
   <style>
     html {
-      scrollbar-color: #22d3ee #06080f;
+      scrollbar-color: #22D3EE #06080f;
       scrollbar-width: thin;
     }
 
@@ -50,13 +50,13 @@
     }
 
     ::-webkit-scrollbar-thumb {
-      background: #22d3ee;
+      background: #22D3EE;
       border: 2px solid #06080f;
       border-radius: 999px;
     }
 
     ::-webkit-scrollbar-thumb:hover {
-      background: #67e8f9;
+      background: #22D3EE;
     }
 
     html {
@@ -90,14 +90,14 @@
     }
 
     .gradient-text {
-      background: linear-gradient(135deg, #22d3ee, #a78bfa, #34d399);
+      background: linear-gradient(to right, #22D3EE, #A78BFA);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .company-name {
-      background: linear-gradient(90deg, #fb923c, #f97316);
+      background: linear-gradient(to right, #22D3EE, #A78BFA);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -122,7 +122,7 @@
       bottom: 0;
       width: 0;
       height: 1px;
-      background: #22d3ee;
+      background: #22D3EE;
       transform: translateX(-50%);
       transition: width 0.25s ease;
     }
@@ -154,7 +154,7 @@
       border: 1px solid rgba(34, 211, 238, 0.35);
       border-radius: 6px;
       background: rgba(17, 24, 39, 0.96);
-      color: #22d3ee;
+      color: #22D3EE;
       font-size: 11px;
       font-weight: 700;
       line-height: 1;
@@ -347,7 +347,7 @@
       left: 0;
       width: 100%;
       height: 2px;
-      background: #22d3ee;
+      background: #22D3EE;
       z-index: 60;
     }
 
@@ -365,7 +365,7 @@
   <div class="ambient-background fixed inset-0 pointer-events-none overflow-hidden">
     <div class="absolute -top-40 -left-40 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[120px]"></div>
     <div class="absolute top-1/3 -right-20 w-[400px] h-[400px] bg-accent-2/10 rounded-full blur-[100px]"></div>
-    <div class="absolute bottom-20 left-1/4 w-[350px] h-[350px] bg-accent-3/10 rounded-full blur-[100px]"></div>
+    <div class="absolute bottom-20 left-1/4 w-[350px] h-[350px] bg-accent-2/10 rounded-full blur-[100px]"></div>
   </div>
 
   <!-- Navbar -->
@@ -509,8 +509,8 @@
         </h1>
         <h2 class="text-2xl sm:text-3xl font-semibold text-gray-300 mb-6">Web Developer</h2>
         <p class="introduction text-lg text-[#e5e7eb] sm:text-gray-400 leading-relaxed max-w-lg mb-10">
-          I aim to contribute effectively in a professional environment by leveraging my technical expertise and
-          management skills to achieve targets and deliver high performance.
+          I’m a Full Stack Developer specializing in Laravel, PHP, React.js, and MySQL. I build scalable, secure, and
+          user-friendly web applications with a focus on performance and clean code.
         </p>
         <div class="flex flex-wrap gap-2 sm:gap-3">
           <a href="#projects"
@@ -684,50 +684,75 @@
 
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">⚡</div>
+          class="group bg-card border border-gray-800 hover:border-[#22D3EE]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(34,211,238,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center">
+            <img src="https://cdn.simpleicons.org/php/777BB4" alt="" class="h-10 w-10 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">PHP</h4>
           <p class="text-xs text-gray-500 mt-1">Core Language</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">🌐</div>
+          class="group bg-card border border-gray-800 hover:border-[#A78BFA]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(167,139,250,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center">
+            <img src="https://cdn.simpleicons.org/laravel/FF2D20" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">Laravel</h4>
           <p class="text-xs text-gray-500 mt-1">Framework</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">🎨</div>
+          class="group bg-card border border-gray-800 hover:border-[#22D3EE]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(34,211,238,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center gap-2">
+            <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" class="h-7 w-7 transition-transform duration-300 group-hover:scale-110">
+            <img src="https://cdn.simpleicons.org/jquery/0769AD" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">JS / jQuery / AJAX</h4>
           <p class="text-xs text-gray-500 mt-1">Frontend</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">🚀</div>
+          class="group bg-card border border-gray-800 hover:border-[#A78BFA]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(167,139,250,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center">
+            <img src="https://cdn.simpleicons.org/react/61DAFB" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">React</h4>
           <p class="text-xs text-gray-500 mt-1">Library</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">🖌️</div>
+          class="group bg-card border border-gray-800 hover:border-[#22D3EE]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(34,211,238,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center gap-2">
+            <img src="https://cdn.simpleicons.org/css/1572B6" alt="" class="h-7 w-7 transition-transform duration-300 group-hover:scale-110">
+            <img src="https://cdn.simpleicons.org/bootstrap/7952B3" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+            <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">CSS / Bootstrap / Tailwind</h4>
           <p class="text-xs text-gray-500 mt-1">Styling</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">💾</div>
+          class="group bg-card border border-gray-800 hover:border-[#A78BFA]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(167,139,250,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center gap-2">
+            <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" class="h-11 w-11 transition-transform duration-300 group-hover:scale-110">
+            <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">MySQL / PostgreSQL</h4>
           <p class="text-xs text-gray-500 mt-1">Databases</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">🛠️</div>
+          class="group bg-card border border-gray-800 hover:border-[#22D3EE]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(34,211,238,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center gap-2">
+            <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+            <img src="https://cdn.simpleicons.org/gitlab/FC6D26" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">GitHub / GitLab</h4>
           <p class="text-xs text-gray-500 mt-1">Version Control</p>
         </div>
         <div
-          class="bg-card border border-gray-800 hover:border-accent/40  p-5 text-center transition hover:-translate-y-1">
-          <div class="text-3xl mb-3">📋</div>
+          class="group bg-card border border-gray-800 hover:border-[#A78BFA]/50 p-5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_8px_24px_rgba(167,139,250,.12)]">
+          <div class="mb-3 flex h-8 items-center justify-center gap-2">
+            <img src="https://cdn.simpleicons.org/clickup/7B68EE" alt="" class="h-8 w-8 transition-transform duration-300 group-hover:scale-110">
+            <span class="block h-8 w-8 overflow-hidden">
+              <img src="https://cdn.prod.website-files.com/5ad15d8c3265e9c49b438f4e/6466189d75012f23f1b118df_Shape%20(1).svg" alt="Usersnap" class="h-8 w-[171px] max-w-none transition-transform duration-300 group-hover:scale-110">
+            </span>
+            <img src="https://cdn.simpleicons.org/trello/0052CC" alt="" class="h-7 w-7 transition-transform duration-300 group-hover:scale-110">
+          </div>
           <h4 class="font-semibold">ClickUp / Usersnap / Trello</h4>
           <p class="text-xs text-gray-500 mt-1">Project Management</p>
         </div>
@@ -1136,8 +1161,8 @@
         stroke-dashoffset="182.212" />
       <defs>
         <linearGradient id="scroll-progress-gradient" x1="0" y1="0" x2="64" y2="64">
-          <stop offset="0%" stop-color="#22d3ee" />
-          <stop offset="100%" stop-color="#a78bfa" />
+          <stop offset="0%" stop-color="#22D3EE" />
+          <stop offset="100%" stop-color="#A78BFA" />
         </linearGradient>
       </defs>
     </svg>
