@@ -828,7 +828,7 @@
 
       <div
         class="border-t border-gray-800/70 pt-6 flex flex-col sm:flex-row items-center justify-center gap-3 text-sm text-gray-500 text-center">
-        <p>© 2026 Md Sohel Rana. All rights reserved.</p>
+        <p>© <span id="copyright-year"></span> Md Sohel Rana. All rights reserved.</p>
       </div>
     </div>
 
@@ -935,6 +935,8 @@
     window.addEventListener('resize', updateBackToTop);
     updateBackToTop();
     backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    document.getElementById('copyright-year').textContent = new Date().getFullYear();
   </script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
