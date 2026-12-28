@@ -103,6 +103,35 @@
       background-clip: text;
     }
 
+    .experience-grid {
+      position: relative;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .experience-card {
+      position: relative;
+      border: 1px solid rgba(107, 114, 128, 0.35);
+      border-left: 2px solid #22D3EE;
+      background: rgba(17, 24, 39, 0.6);
+      padding: 1rem 1.1rem;
+      transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+    }
+
+    .experience-card:hover {
+      transform: translateX(4px);
+      border-color: rgba(167, 139, 250, 0.55);
+      background: rgba(17, 24, 39, 0.85);
+    }
+
+    .experience-card .experience-period {
+      color: #22D3EE;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
     .glass {
       background: rgba(17, 24, 39, 0.75);
       backdrop-filter: blur(16px);
@@ -509,7 +538,8 @@
         </h1>
         <h2 class="text-2xl sm:text-3xl font-semibold text-gray-300 mb-6">Full-Stack Developer</h2>
         <p class="introduction text-lg text-[#e5e7eb] sm:text-gray-400 leading-relaxed max-w-lg mb-8">
-          I’m a Full-Stack Developer specializing in PHP, Laravel, React.js, TailwindCSS, Bootstrap and MySQL. I build scalable, secure, and
+          I’m a Full-Stack Developer specializing in PHP, Laravel, React.js, TailwindCSS, Bootstrap and MySQL. I build
+          scalable, secure, and
           user-friendly web applications with a focus on performance and clean code.
         </p>
         <div class="flex flex-wrap gap-2 sm:gap-3">
@@ -595,37 +625,42 @@
         </div>
       </div>
 
-      <div class="grid md:grid-cols-5 gap-10 items-start">
-        <div class="md:col-span-3 space-y-2 text-gray-300 leading-relaxed">
+      <div class="grid md:grid-cols-[minmax(0,1.15fr)_minmax(280px,.85fr)] gap-6 lg:gap-10 items-stretch">
+        <div class="min-w-0 text-gray-300 leading-relaxed">
+          <p class="text-sm sm:text-base text-gray-300">
+            Full-Stack Developer focused on building scalable Laravel, React, and MySQL web applications with clean
+            architecture.
+          </p>
+          <div class="experience-grid mt-5">
+            <div class="experience-card">
+              <p class="experience-period">2019 – 2022 · Human Resources (HR)</p>
+              <p class="mt-1 text-sm leading-relaxed text-gray-300">
+                Worked at Luminous Labs, gaining experience in management and organizational responsibilities.
+              </p>
+            </div>
+            <div class="experience-card">
+              <p class="experience-period">2022 – 2025 · FULL-STACK DEVELOPER</p>
+              <p class="mt-1 text-sm leading-relaxed text-gray-300">
+                Worked at Luminous Labs, specializing in PHP, Laravel, React.js, and MySQL.
+              </p>
+            </div>
+          </div>
 
-          <p>
-            I aim to leverage my technical expertise, management skills, creativity, and problem-solving abilities to
-            deliver high-quality results and contribute to organizational growth.
-          </p>
-          <p>
-            From 2019 to 2022, I worked in HR at <span class="company-name font-semibold">Luminous Labs</span>, gaining
-            experience in management and organizational responsibilities.
-          </p>
-          <p>
-            From 2022 to 2025, I worked as a Full-Stack Developer at <span class="company-name font-semibold">Luminous
-              Labs</span>, specializing in PHP, Laravel, React.js, and MySQL.
-          </p>
-
-          <div class="flex flex-wrap items-center gap-2">
-            <p class="text-sm text-gray-300">Currently available for</p>
+          <div class="mt-5 flex flex-wrap items-center gap-2">
+            <p class="mr-1 text-sm text-gray-300 italic">Currently available for</p>
             <div class="flex flex-wrap gap-2">
               <span
-                class="inline-flex items-center gap-1.5 border border-accent/50 text-accent text-xs font-medium px-3 py-1.5 bg-transparent">
+                class="inline-flex items-center gap-1.5 border border-cyan-400/50 text-cyan-300 text-xs font-medium px-3 py-1.5 bg-transparent">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
                 Remote
               </span>
               <span
-                class="inline-flex items-center gap-1.5 border border-accent/50 text-accent text-xs font-medium px-3 py-1.5 bg-transparent">
+                class="inline-flex items-center gap-1.5 border border-cyan-400/50 text-cyan-300 text-xs font-medium px-3 py-1.5 bg-transparent">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
                 Freelance
               </span>
               <span
-                class="inline-flex items-center gap-1.5 border border-accent/50 text-accent text-xs font-medium px-3 py-1.5 bg-transparent">
+                class="inline-flex items-center gap-1.5 border border-cyan-400/50 text-cyan-300 text-xs font-medium px-3 py-1.5 bg-transparent">
                 <span class="w-1.5 h-1.5 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
                 Full-time
               </span>
@@ -633,37 +668,42 @@
           </div>
         </div>
 
-        <div class="md:col-span-2 bg-card border border-gray-800 p-6">
-          <h3 class="text-lg font-semibold mb-5 gradient-text">Quick Facts</h3>
-          <ul class="space-y-3.5 text-sm text-gray-300">
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> Mirpur DOHS, Dhaka, Bangladesh</li>
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> 3+ years experience (2022–2025)</li>
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> Full-Stack Developer</li>
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> PHP • Laravel • React • Tailwind •
-              Bootstrap</li>
-            <li class="flex gap-3"><span class="text-accent shrink-0">→</span> English, Bengali</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Education -->
-      <div class="mt-10 sm:mt-12">
-        <h3 class="text-xl font-bold mb-6 gradient-text uppercase">Education</h3>
-        <div class="grid sm:grid-cols-3 gap-5">
-          <div class="bg-card/60 border border-gray-800  p-5 hover:border-accent/40 transition">
-            <h4 class="font-semibold mb-1">SSC</h4>
-            <p class="text-gray-400 text-sm">Elliotgonj R.B. High School</p>
-            <p class="text-xs text-gray-500 mt-2">2007 – 2012</p>
+        <div class="relative overflow-hidden border border-gray-800 bg-card/60 p-6 sm:p-7">
+          <div class="pointer-events-none absolute inset-0 opacity-[0.08]"
+            style="background-image: linear-gradient(rgba(6,182,212,.7) 1px, transparent 1px), linear-gradient(90deg, rgba(6,182,212,.7) 1px, transparent 1px); background-size: 28px 28px;">
           </div>
-          <div class="bg-card/60 border border-gray-800  p-5 hover:border-accent/40 transition">
-            <h4 class="font-semibold mb-1">HSC</h4>
-            <p class="text-gray-400 text-sm">Chandina Redwan Ahmed University College</p>
-            <p class="text-xs text-gray-500 mt-2">2012 – 2014</p>
-          </div>
-          <div class="bg-card/60 border border-gray-800  p-5 hover:border-accent/40 transition">
-            <h4 class="font-semibold mb-1">BSS</h4>
-            <p class="text-gray-400 text-sm">Gouripur Munshi Fazlur Rahman Govt. College</p>
-            <p class="text-xs text-gray-500 mt-2">2015 – 2017</p>
+          <div class="relative">
+            <h3 class="mb-6 text-lg font-semibold gradient-text uppercase">Education</h3>
+            <div
+              class="relative space-y-7 before:absolute before:left-[5px] before:top-2 before:h-[calc(100%-3.25rem)] before:w-px before:bg-cyan-500/40">
+              <div class="relative pl-7">
+                <span
+                  class="absolute left-0 top-1.5 h-[11px] w-[11px] rounded-full border-2 border-cyan-400 bg-card shadow-[0_0_10px_rgba(6,182,212,.45)]"></span>
+                <div class="flex items-start justify-between gap-3">
+                  <h4 class="font-semibold text-gray-100">BSS</h4>
+                  <p class="text-xs text-cyan-300 whitespace-nowrap">2015 – 2017</p>
+                </div>
+                <p class="mt-1 text-sm leading-relaxed text-gray-400">Gouripur Munshi Fazlur Rahman Govt. College</p>
+              </div>
+              <div class="relative pl-7">
+                <span
+                  class="absolute left-0 top-1.5 h-[11px] w-[11px] rounded-full border-2 border-cyan-400 bg-card shadow-[0_0_10px_rgba(6,182,212,.45)]"></span>
+                <div class="flex items-start justify-between gap-3">
+                  <h4 class="font-semibold text-gray-100">HSC</h4>
+                  <p class="text-xs text-cyan-300 whitespace-nowrap">2012 – 2014</p>
+                </div>
+                <p class="mt-1 text-sm leading-relaxed text-gray-400">Chandina Redwan Ahmed University College</p>
+              </div>
+              <div class="relative pl-7">
+                <span
+                  class="absolute left-0 top-1.5 h-[11px] w-[11px] rounded-full border-2 border-cyan-400 bg-card shadow-[0_0_10px_rgba(6,182,212,.45)]"></span>
+                <div class="flex items-start justify-between gap-3">
+                  <h4 class="font-semibold text-gray-100">SSC</h4>
+                  <p class="text-xs text-cyan-300 whitespace-nowrap">2007 – 2012</p>
+                </div>
+                <p class="mt-1 text-sm leading-relaxed text-gray-400">Eliotgonj Rajendra Bishwanath High School</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1101,9 +1141,43 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/50">
-          <a href="https://www.archimple.com" target="_blank" rel="noopener noreferrer"
-            class="flex h-52 items-center justify-center bg-gradient-to-br from-gray-900 to-gray-800 text-3xl font-bold text-gray-500 transition group-hover:text-[#22D3EE]">Archimple</a>
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          <a href="https://buyerseller.asia" target="_blank" rel="noopener noreferrer"
+            class="block h-52 overflow-hidden"><img src="https://i.postimg.cc/6qhhPbZZ/Buyerseller.png" alt="Buyerseller"
+              class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]">
+            </a>
+          <div class="flex flex-1 flex-col p-5">
+            <h3 class="text-xl font-bold"><a href="https://buyerseller.asia" target="_blank" rel="noopener noreferrer"
+                class="transition hover:text-[#A78BFA]">Buyerseller</a></h3>
+            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px]"><span class="rounded-full border px-2 py-1 text-[11px]"
+                style="border-color:#22D3EE;color:#22D3EE">PHP</span><span
+                class="rounded-full border px-2 py-1 text-[11px]"
+                style="border-color:#22D3EE;color:#22D3EE">Laravel</span><span
+                class="rounded-full border px-2 py-1 text-[11px]"
+                style="border-color:#22D3EE;color:#22D3EE">Bootstrap</span><span
+                class="rounded-full border px-2 py-1 text-[11px]"
+                style="border-color:#22D3EE;color:#22D3EE">MySQL</span></div>
+            <p class="mt-4 text-sm leading-6 text-gray-400">Global B2B marketplace where sellers can list products and
+              sell directly worldwide.</p>
+            <div class="mt-auto pt-5"><a href="https://buyerseller.asia" target="_blank" rel="noopener noreferrer"
+                class="text-sm font-medium text-[#22D3EE] transition hover:text-[#A78BFA] hover:underline"><span
+                  class="inline-flex items-center gap-1.5">Live Demo<svg aria-hidden="true" class="h-3.5 w-3.5"
+                    viewBox="0 0 20 20" fill="none">
+                    <path d="M11 4l5 5-5 5M16 9H4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                      stroke-linejoin="round" />
+                  </svg></span></a></div>
+          </div>
+        </article>
+
+        <article
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          <div
+            class="relative flex h-52 items-center justify-center overflow-hidden bg-gradient-to-br from-gray-900 to-gray-800 p-8">
+            <img src="https://i.postimg.cc/rmnbHm2Z/Archimple.png" alt="Archimple"
+              class="max-h-full max-w-full object-contain">
+            <span
+              class="absolute right-3 top-3 rounded-full border border-gray-600/70 bg-gray-950/80 px-2.5 py-1 text-[10px] font-medium tracking-wide text-gray-400 backdrop-blur-sm">Archived</span>
+          </div>
           <div class="flex flex-1 flex-col p-5">
             <h3 class="text-xl font-bold"><a href="https://www.archimple.com" target="_blank" rel="noopener noreferrer"
                 class="transition hover:text-[#22D3EE]">Archimple</a></h3>
@@ -1119,40 +1193,7 @@
                 style="border-color:#22D3EE;color:#22D3EE">Bootstrap</span></div>
             <p class="mt-4 text-sm leading-6 text-gray-400">Online architectural design platform offering customized
               house plans and professional services.</p>
-            <div class="mt-auto pt-5"><a href="https://www.archimple.com" target="_blank" rel="noopener noreferrer"
-                class="text-sm font-medium text-[#22D3EE] transition hover:text-[#A78BFA] hover:underline"><span
-                  class="inline-flex items-center gap-1.5">Live Demo<svg aria-hidden="true" class="h-3.5 w-3.5"
-                    viewBox="0 0 20 20" fill="none">
-                    <path d="M11 4l5 5-5 5M16 9H4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                      stroke-linejoin="round" />
-                  </svg></span></a></div>
-          </div>
-        </article>
-
-        <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
-          <a href="https://www.buyerseller.ca" target="_blank" rel="noopener noreferrer"
-            class="flex h-52 items-center justify-center bg-gradient-to-br from-gray-900 to-gray-800 text-3xl font-bold text-gray-500 transition group-hover:text-[#A78BFA]">Buyerseller</a>
-          <div class="flex flex-1 flex-col p-5">
-            <h3 class="text-xl font-bold"><a href="https://www.buyerseller.ca" target="_blank" rel="noopener noreferrer"
-                class="transition hover:text-[#A78BFA]">Buyerseller</a></h3>
-            <div class="mt-3 flex flex-wrap gap-1.5 text-[11px]"><span class="rounded-full border px-2 py-1 text-[11px]"
-                style="border-color:#22D3EE;color:#22D3EE">PHP</span><span
-                class="rounded-full border px-2 py-1 text-[11px]"
-                style="border-color:#22D3EE;color:#22D3EE">Laravel</span><span
-                class="rounded-full border px-2 py-1 text-[11px]"
-                style="border-color:#22D3EE;color:#22D3EE">Bootstrap</span><span
-                class="rounded-full border px-2 py-1 text-[11px]"
-                style="border-color:#22D3EE;color:#22D3EE">MySQL</span></div>
-            <p class="mt-4 text-sm leading-6 text-gray-400">Global B2B marketplace where sellers can list products and
-              sell directly worldwide.</p>
-            <div class="mt-auto pt-5"><a href="https://www.buyerseller.ca" target="_blank" rel="noopener noreferrer"
-                class="text-sm font-medium text-[#22D3EE] transition hover:text-[#A78BFA] hover:underline"><span
-                  class="inline-flex items-center gap-1.5">Live Demo<svg aria-hidden="true" class="h-3.5 w-3.5"
-                    viewBox="0 0 20 20" fill="none">
-                    <path d="M11 4l5 5-5 5M16 9H4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                      stroke-linejoin="round" />
-                  </svg></span></a></div>
+            <div class="mt-auto pt-5"><span class="text-sm italic text-gray-500">Offline (client project)</span></div>
           </div>
         </article>
       </div>
