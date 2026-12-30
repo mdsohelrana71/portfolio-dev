@@ -39,6 +39,13 @@
     html {
       scrollbar-color: #22D3EE #06080f;
       scrollbar-width: thin;
+      scroll-padding-top: 4.25rem;
+    }
+
+    @media (max-width: 767px) {
+      html {
+        scroll-padding-top: 3.25rem;
+      }
     }
 
     ::-webkit-scrollbar {
@@ -119,7 +126,6 @@
     }
 
     .experience-card:hover {
-      transform: translateX(4px);
       border-color: rgba(167, 139, 250, 0.55);
       background: rgba(17, 24, 39, 0.85);
     }
@@ -920,7 +926,8 @@
   <section id="projects" class="pt-7 pb-10 sm:py-16 border-t-2 border-gray-700/70">
     <div class="max-w-6xl mx-auto px-5 sm:px-6">
       <div class="mb-10 text-center">
-        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-accent uppercase">FEATURED PROJECTS</h2>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-accent mb-3 uppercase">FEATURED PROJECTS</h2>
+        <p class="text-sm font-semibold tracking-[0.25em] text-accent  uppercase">WEB APPS & CLIENT WORK</p>
         <div class="mx-auto mt-3 flex w-40 sm:w-56 items-center gap-2">
           <span class="h-px flex-1 bg-gradient-to-r from-transparent to-accent"></span>
           <span class="h-1.5 w-1.5 rounded-full bg-accent shadow-[0_0_8px_rgba(34,211,238,.8)]"></span>
@@ -931,7 +938,7 @@
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <!-- Project cards -->
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/50 hover:shadow-[0_12px_32px_rgba(34,211,238,.10)]">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#22D3EE]/50 hover:shadow-[0_12px_32px_rgba(34,211,238,.10)]">
           <a href="https://textcrm.chat" target="_blank" rel="noopener noreferrer" class="block h-52 overflow-hidden">
             <img src="https://i.postimg.cc/sxMxcMFG/Text-CRM-Whats-App-First-CRM-for-Seamless-Customer-Engagement.png"
               alt="TextCRM"
@@ -963,7 +970,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50 hover:shadow-[0_12px_32px_rgba(167,139,250,.10)]">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#A78BFA]/50 hover:shadow-[0_12px_32px_rgba(167,139,250,.10)]">
           <a href="https://www.dropmatix.com/droptienda" target="_blank" rel="noopener noreferrer"
             class="block h-52 overflow-hidden">
             <img
@@ -1002,7 +1009,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#22D3EE]/50">
           <div class="h-52 overflow-hidden"><img src="https://i.postimg.cc/q7Yv7khm/DHL.png" alt="DHL Program"
               class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"></div>
           <div class="flex flex-1 flex-col p-5">
@@ -1024,7 +1031,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#22D3EE]/50">
           <a href="https://msrstore.infinityfree.me/" target="_blank" rel="noopener noreferrer"
             class="block h-52 overflow-hidden"><img src="https://i.postimg.cc/Z5Zrn9c2/Home-MSR-Store.png"
               alt="MSR Store"
@@ -1056,7 +1063,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#A78BFA]/50">
           <a href="https://kobibd.com" target="_blank" rel="noopener noreferrer" class="block h-52 overflow-hidden"><img
               src="https://i.postimg.cc/XqGKqJz5/kaba-ba-da-data-kama-kaba-ba-da-data-kama.png" alt="KobiBD"
               class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"></a>
@@ -1084,7 +1091,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#22D3EE]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#22D3EE]/50">
           <a href="https://nick.com.bd" target="_blank" rel="noopener noreferrer"
             class="block h-52 overflow-hidden"><img
               src="https://i.postimg.cc/t4wWV23V/NICK-E-commerce-Header-08-02-2026-02-18-PM.png" alt="Nick"
@@ -1113,7 +1120,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#A78BFA]/50">
           <a href="https://amaderhat.com" target="_blank" rel="noopener noreferrer"
             class="block h-52 overflow-hidden"><img src="https://i.postimg.cc/65PSM4K9/amaderhat.png" alt="Amaderhat"
               class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"></a>
@@ -1141,7 +1148,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#A78BFA]/50">
           <a href="https://buyerseller.asia" target="_blank" rel="noopener noreferrer"
             class="block h-52 overflow-hidden"><img src="https://i.postimg.cc/6qhhPbZZ/Buyerseller.png" alt="Buyerseller"
               class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]">
@@ -1170,7 +1177,7 @@
         </article>
 
         <article
-          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all duration-300 hover:-translate-y-1.5 hover:border-[#A78BFA]/50">
+          class="project-card group flex h-full flex-col overflow-hidden  border border-gray-800 bg-card transition-all hover:border-[#A78BFA]/50">
           <div
             class="relative flex h-52 items-center justify-center overflow-hidden bg-gradient-to-br from-gray-900 to-gray-800 p-8">
             <img src="https://i.postimg.cc/rmnbHm2Z/Archimple.png" alt="Archimple"
